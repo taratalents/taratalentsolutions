@@ -137,66 +137,13 @@ section{padding:80px 6%}nav{padding:10px 6%}#mb{display:block}
 }
 @media(max-width:480px){.stats{grid-template-columns:1fr 1fr;gap:10px}.stat{padding:16px}.stat b{font-size:1.7rem}.hero .btn{width:100%;text-align:center}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
-
-/* ===== V2 PREMIUM ===== */
-h1{font-size:clamp(2.7rem,8vw,6.6rem);letter-spacing:-.035em;line-height:1.02}
-h2{font-size:clamp(2.2rem,5.2vw,4.4rem);letter-spacing:-.03em}
-section{padding:130px 7%}.lead{font-size:1.2rem}
-#home{text-align:center}.hero{margin:auto}.hero p{margin-inline:auto;font-size:1.3rem}
-.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;animation:bl 16s ease-in-out infinite alternate;z-index:1}
-.b1{width:480px;height:480px;background:var(--acc2);top:-10%;left:-8%}.b2{width:420px;height:420px;background:var(--cy);bottom:-12%;right:-6%;animation-delay:-6s;opacity:.22}
-@keyframes bl{to{transform:translate(80px,60px) scale(1.2)}}
-.scr{position:absolute;bottom:26px;left:50%;width:24px;height:40px;margin-left:-12px;border:2px solid var(--line);border-radius:14px;z-index:2}
-.scr:after{content:"";position:absolute;top:7px;left:50%;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.8s infinite}
-@keyframes sc{to{transform:translateY(14px);opacity:0}}
-.stmt{font:800 clamp(1.8rem,4.6vw,3.8rem)/1.2 Sora;letter-spacing:-.02em;max-width:1100px;margin:auto;text-align:center}
-.stmt span{color:rgba(255,255,255,.14);transition:color .5s}.stmt span.on{color:#fff}
-.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(220px,auto);gap:18px}
-.bt{grid-column:span 2;display:flex;flex-direction:column;justify-content:flex-end;min-height:230px}
-.bt.w{grid-column:span 3}.bt.x{grid-column:span 4;background:radial-gradient(circle at 85% 20%,rgba(124,92,255,.35),transparent 55%),var(--card)}
-.bt .big{font:800 clamp(3rem,6vw,5.5rem)/1 Sora;margin:6px 0;background:linear-gradient(90deg,#fff,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
-.bt .ic{margin-bottom:auto}
-.pth{display:grid;grid-template-columns:1fr 1fr;gap:22px}
-.pth .card{padding:52px 40px;min-height:340px;display:flex;flex-direction:column;align-items:flex-start}
-.pth h3{font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:14px}.pth p{font-size:1.05rem;margin-bottom:26px}.pth .btn{margin-top:auto}
-.mega{text-align:center;overflow:hidden}
-.mega:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(124,92,255,.35),transparent 60%)}
-.mega .wrap{position:relative}.mega h2{font-size:clamp(2.6rem,7.5vw,6.5rem);margin-bottom:28px}
-.card{transform-style:preserve-3d;will-change:transform}
-@media(max-width:960px){.bento{grid-template-columns:1fr 1fr}.bt,.bt.w,.bt.x{grid-column:span 2}.pth{grid-template-columns:1fr}}
-@media(max-width:560px){section{padding:90px 6%}.bento{grid-template-columns:1fr}.bt,.bt.w,.bt.x{grid-column:span 1}.pth .card{padding:36px 26px}}
-
-/* ===== LOGO ANIMATION ===== */
-.lg{position:relative;width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden;animation:gp 3.5s ease-in-out infinite;transition:transform .5s}
-.lg:before{content:"";position:absolute;inset:-70%;background:conic-gradient(transparent 0,var(--acc),var(--acc2),var(--cy),transparent 62%);animation:sp 3.2s linear infinite}
-.lg:after{content:"";position:absolute;inset:2px;border-radius:11px;background:#07142a}
-.lg img,.lg i{position:relative;z-index:2;width:100%;height:100%;object-fit:contain;padding:6px;border-radius:0;background:none;font:800 1.2rem Sora;font-style:normal;align-items:center;justify-content:center}
-.logo:hover .lg{transform:rotate(-8deg) scale(1.1)}
-.logo b{background:linear-gradient(100deg,#fff 40%,var(--acc) 50%,#fff 60%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
-@keyframes sh{to{background-position:-250% 0}}
-@keyframes gp{50%{box-shadow:0 0 26px rgba(77,163,255,.55)}}
-/* intro */
-#pre{position:fixed;inset:0;z-index:3000;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:transform .9s cubic-bezier(.77,0,.18,1);animation:ah .1s 4.5s forwards}
-#pre.out{transform:translateY(-100%)}
-@keyframes ah{to{visibility:hidden}}
-.pl{position:relative;width:130px;height:130px;display:flex;align-items:center;justify-content:center;animation:pi .9s cubic-bezier(.2,.8,.2,1) both}
-.pl svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
-.pl .arc{stroke-dasharray:340;animation:dr 1.6s .2s cubic-bezier(.6,0,.2,1) both}
-.pl img,.pl i{width:72px;height:72px;object-fit:contain;animation:pz 1.2s .3s both;align-items:center;justify-content:center;border-radius:18px;background:linear-gradient(135deg,var(--acc),var(--acc2));font:800 2rem Sora;font-style:normal}
-.pl img{background:none}
-.pt{font:600 1rem Sora;letter-spacing:.35em;color:var(--mut);animation:tr 1.4s .5s both;text-transform:uppercase}
-@keyframes pi{from{opacity:0;transform:scale(.6)}}
-@keyframes dr{from{stroke-dashoffset:340}to{stroke-dashoffset:0}}
-@keyframes pz{from{opacity:0;transform:scale(.4) rotate(-20deg)}}
-@keyframes tr{from{opacity:0;letter-spacing:.8em}}
 </style>
 </head>
 <body>
-<div id="pre"><div class="pl"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="3"/><circle class="arc" cx="60" cy="60" r="54" fill="none" stroke="url(#gd)" stroke-width="3" stroke-linecap="round"/><defs><linearGradient id="gd"><stop offset="0" stop-color="#4da3ff"/><stop offset="1" stop-color="#2de2c5"/></linearGradient></defs></svg><img src="assets/images/logo.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><i>T</i></div><div class="pt">TARA Talent Solutions</div></div>
 <div id="bar"></div><div id="glow"></div>
 
 <nav id="nav">
-  <a href="#home" class="logo"><span class="lg"><img src="assets/images/logo.png" alt="TARA logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><i>T</i></span><b>TARA Talent Solutions</b></a>
+  <a href="#home" class="logo"><img src="assets/images/logo.png" alt="TARA logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><i>T</i><b>TARA Talent Solutions</b></a>
   <button id="mb" aria-label="Open menu">☰</button>
   <div class="links" id="lk">
     <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#careers">Careers</a><a href="#contact" class="cta">Contact</a>
@@ -204,7 +151,7 @@ section{padding:130px 7%}.lead{font-size:1.2rem}
 </nav>
 
 <section id="home">
-  <canvas id="cv"></canvas><div class="blob b1"></div><div class="blob b2"></div><div class="scr"></div>
+  <canvas id="cv"></canvas>
   <div class="wrap hero">
     <div class="pill">Hiring across 28+ cities in India</div>
     <h1>Hire the talent that builds <span class="g" id="tw"></span></h1>
@@ -220,8 +167,6 @@ section{padding:130px 7%}.lead{font-size:1.2rem}
 </section>
 
 <div class="mq"><div id="mqi"></div></div>
-
-<section id="stmt"><p class="stmt" id="st">We believe great companies are built by great people. Our job is to find them, with integrity, transparency and accountability, across every city in India.</p></section>
 
 <section id="about">
   <div class="wrap ab">
@@ -239,17 +184,13 @@ section{padding:130px 7%}.lead{font-size:1.2rem}
 
 <section id="why" style="background:var(--bg2)">
   <div class="wrap">
-    <h2 class="rv">Built to earn <span class="g">your trust</span></h2>
-    <p class="lead rv">Scale, discipline and long-term partnership behind every mandate.</p>
-    <div class="bento">
-      <div class="card bt x rv"><div class="ic">🌏</div><h3>PAN India reach</h3><div class="big"><span data-c="28">0</span>+</div><p>Cities covered, from metros to emerging hubs, with deep local hiring presence.</p></div>
-      <div class="card bt rv"><div class="ic">✅</div><h3>Placements</h3><div class="big"><span data-c="5000">0</span>+</div><p>People placed across industries.</p></div>
-      <div class="card bt rv"><div class="ic">🏢</div><h3>Organizations</h3><div class="big"><span data-c="250">0</span>+</div><p>Teams that trust us to hire.</p></div>
-      <div class="card bt rv"><div class="ic">⏳</div><h3>Experience</h3><div class="big"><span data-c="10">0</span>+</div><p>Years of recruitment expertise.</p></div>
-      <div class="card bt w rv"><div class="ic">🛡️</div><h3>Ethical, compliant, transparent</h3><p>Structured recruitment frameworks built for scale, with clear communication at every step.</p></div>
-      <div class="card bt w rv"><div class="ic">🔒</div><h3>Confidential leadership search</h3><p>Senior mandates handled discreetly and aligned with your strategy and culture.</p></div>
-      <div class="card bt w rv"><div class="ic">🎯</div><h3>Industry expertise</h3><p>IT, Non-IT, corporate, sales and leadership hiring under one roof.</p></div>
-      <div class="card bt w rv"><div class="ic">🚀</div><h3>Future-focused</h3><p>Talent strategies aligned with your long-term business growth.</p></div>
+    <h2 class="rv">Why organizations <span class="g">trust TARA</span></h2>
+    <p class="lead rv">Credibility, scale and long-term partnership in every mandate.</p>
+    <div class="grid">
+      <div class="card rv"><div class="ic">🌏</div><h3>PAN India reach</h3><p>Deep hiring presence across metro cities and emerging hubs.</p></div>
+      <div class="card rv"><div class="ic">🏢</div><h3>Enterprise-grade hiring</h3><p>Structured, compliant recruitment frameworks built for scale.</p></div>
+      <div class="card rv"><div class="ic">🎯</div><h3>Industry expertise</h3><p>IT, Non-IT, corporate, sales and leadership hiring under one roof.</p></div>
+      <div class="card rv"><div class="ic">🚀</div><h3>Future-focused approach</h3><p>Talent strategies aligned with your long-term business growth.</p></div>
     </div>
   </div>
 </section>
@@ -294,17 +235,6 @@ section{padding:130px 7%}.lead{font-size:1.2rem}
   </div>
 </section>
 
-<section id="paths">
-  <div class="wrap">
-    <h2 class="rv" style="text-align:center">Whoever you are, <span class="g">we start here</span></h2>
-    <p class="lead rv" style="text-align:center;margin-inline:auto">Two journeys, one commitment: the right match.</p>
-    <div class="pth">
-      <div class="card rv"><div class="ic">🏢</div><h3>For employers</h3><p>Tell us the role, the team and the timeline. We map the market, screen candidates and coordinate interviews until the offer is accepted.</p><a href="#contact" class="btn">Start hiring</a></div>
-      <div class="card rv"><div class="ic">🧑‍💼</div><h3>For job seekers</h3><p>Share your resume once. We reach out when a role fits your skills and goals, across IT, corporate, sales and operations.</p><a href="#careers" class="btn o">See opportunities</a></div>
-    </div>
-  </div>
-</section>
-
 <section id="careers" style="background:var(--bg2)">
   <div class="wrap">
     <h2 class="rv">Careers at <span class="g">TARA</span></h2>
@@ -343,8 +273,6 @@ section{padding:130px 7%}.lead{font-size:1.2rem}
   </div>
 </section>
 
-<section class="mega"><div class="wrap"><h2 class="rv">Ready to build your <span class="g">dream team?</span></h2><a href="#contact" class="btn rv">Talk to our team</a></div></section>
-
 <section id="contact" style="background:var(--bg2)">
   <div class="wrap">
     <h2 class="rv">Let's solve your <span class="g">hiring challenges</span></h2>
@@ -372,7 +300,7 @@ section{padding:130px 7%}.lead{font-size:1.2rem}
 
 <footer>
   <div class="fg">
-    <div><span class="lg" style="margin-bottom:16px"><img src="assets/images/logo.png" alt="TARA logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><i>T</i></span><h4>TARA Talent Solutions</h4>A future-ready recruitment and hiring consultancy serving organizations across India.
+    <div><h4>TARA Talent Solutions</h4>A future-ready recruitment and hiring consultancy serving organizations across India.
       <div class="so">
         <a href="https://www.linkedin.com/company/taratalentsolutions" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt=""></a>
         <a href="https://youtube.com/@taratalentsolutions" target="_blank" rel="noopener" aria-label="YouTube"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt=""></a>
@@ -433,21 +361,6 @@ cv.parentElement.addEventListener('pointermove',e=>{const r=cv.getBoundingClient
       if(dd<16000){c.strokeStyle='rgba(77,163,255,'+(.22*(1-dd/16000))+')';c.beginPath();c.moveTo(p.x,p.y);c.lineTo(q.x,q.y);c.stroke()}}
     const ex=p.x-mx,ey=p.y-my;if(ex*ex+ey*ey<22000){c.strokeStyle='rgba(45,226,197,.5)';c.beginPath();c.moveTo(p.x,p.y);c.lineTo(mx,my);c.stroke()}});
   requestAnimationFrame(d)})();
-
-/* V2 */
-const sp=$('#st');sp.innerHTML=sp.textContent.split(' ').map(w=>'<span>'+w+' </span>').join('');const sw=[...sp.children];
-function sc(){const r=sp.getBoundingClientRect(),p=Math.min(Math.max((innerHeight*.85-r.top)/(r.height+innerHeight*.3),0),1);sw.forEach((w,i)=>w.classList.toggle('on',i/sw.length<p))}
-addEventListener('scroll',sc,{passive:true});sc();
-const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.c,t0=performance.now();
- (function f(t){const p=Math.min((t-t0)/1800,1);el.textContent=Math.floor(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
-$$('[data-c]').forEach(e=>co.observe(e));
-if(matchMedia('(hover:hover)').matches){
-$$('.card').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transition='transform .1s';c.style.transform='perspective(900px) rotateX('+(-y*6)+'deg) rotateY('+(x*6)+'deg) translateY(-6px)'});c.addEventListener('pointerleave',()=>{c.style.transition='transform .5s';c.style.transform=''})});
-$$('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.3)+'px)'});b.addEventListener('pointerleave',()=>b.style.transform='')})}
-
-/* intro */
-const pre=$('#pre'),hd=()=>{pre.classList.add('out');setTimeout(()=>pre.remove(),1000)};
-try{if(sessionStorage.getItem('tp')||matchMedia('(prefers-reduced-motion:reduce)').matches)pre.remove();else{sessionStorage.setItem('tp',1);setTimeout(hd,2100)}}catch(e){setTimeout(hd,2100)}
 </script>
 </body>
 </html>
