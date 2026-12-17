@@ -2,337 +2,638 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<title>TARA Talent Solutions | Recruitment & Hiring</title>
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="TARA Talent Solutions – Enterprise recruitment & hiring consultancy across India.">
-
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
-
+<title>TARA Talent Solutions | AI-Powered Recruitment & Executive Search in India</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="TARA Talent Solutions – cloud-based, AI-powered recruitment: executive search, campus hiring and HR consulting across PAN India.">
+<meta name="theme-color" content="#050d1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{
-  --navy:#0b1c33;
-  --blue:#123a6f;
-  --light:#f4f7fb;
-  --accent:#4da3ff;
-  --text:#333;
-}
-
-*{margin:0;padding:0;box-sizing:border-box;font-family:'Inter',sans-serif;}
-body{background:#fff;color:var(--text);line-height:1.7;}
-
-/* ================= HEADER ================= */
-nav{
-  position:fixed;
-  top:0;left:0;
-  width:100%;
-  background:rgba(11,28,51,.75);
-  backdrop-filter:blur(14px);
-  -webkit-backdrop-filter:blur(14px);
-  padding:10px 8%;
-  display:flex;
-  justify-content:space-between;
-  align-items:center;
-  z-index:1000;
-  box-shadow:0 2px 6px rgba(0,0,0,.15);
-}
-
-.logo-wrap{display:flex;align-items:center;gap:10px;}
-.logo-wrap img{height:40px;}
-.logo-text{color:#fff;font-size:1.05rem;font-weight:700;white-space:nowrap;}
-
-.menu-btn{display:none;font-size:26px;color:#fff;cursor:pointer;}
-
-.nav-links{display:flex;}
-.nav-links a{
-  color:#fff;
-  margin-left:22px;
-  text-decoration:none;
-  font-weight:500;
-  opacity:.85;
-  padding-bottom:6px;
-}
-.nav-links a.active{
-  opacity:1;
-  border-bottom:2px solid var(--accent);
-}
-
-/* ================= MOBILE MENU ================= */
-@media(max-width:768px){
-  .menu-btn{display:block;}
-
-  .nav-links{
-    position:fixed;
-    top:0;right:-100%;
-    width:260px;height:100vh;
-    background:rgba(11,28,51,.95);
-    backdrop-filter:blur(14px);
-    flex-direction:column;
-    padding-top:90px;
-    transition:.35s ease;
-  }
-  .nav-links.open{right:0;}
-  .nav-links a{margin:18px 0;padding-left:30px;}
-
-  /* ✅ LOGO FIX */
-  .logo-wrap img{height:30px;}
-  .logo-text{font-size:.95rem;}
-
-  /* ✅ HEADER THICKNESS FIX */
-  nav{padding:10px 6%;}
-}
-
-.nav-space{height:64px;}
-@media(max-width:768px){
-  .nav-space{height:64px;}
-}
-
-/* ================= HERO ================= */
-header{
-  min-height:90vh;
-  background:linear-gradient(rgba(11,28,51,.75),rgba(11,28,51,.75)),
-  url("https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1600&q=80") center/cover;
-  color:#fff;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  text-align:center;
-  padding:100px 40px 40px;
-}
-
-header h1{font-size:3rem;font-weight:800;margin-bottom:20px;}
-header p{font-size:1.15rem;max-width:800px;margin:auto;opacity:.95;}
-
-.btn{
-  display:inline-block;
-  padding:14px 32px;
-  background:var(--accent);
-  color:#fff;
-  text-decoration:none;
-  border-radius:30px;
-  font-weight:600;
-  margin:18px 10px 10px;
-  transition:.35s ease;
-}
-.btn.outline{background:transparent;border:2px solid #fff;}
-.btn:hover{transform:translateY(-6px);box-shadow:0 12px 25px rgba(0,0,0,.3);}
-
-/* ================= SECTIONS ================= */
-section{padding:90px 8%;}
-section.light{background:var(--light);}
-
-h2{text-align:center;color:var(--navy);margin-bottom:18px;font-size:2.2rem;}
-.sub{text-align:center;max-width:850px;margin:0 auto 60px;color:#555;}
-
-/* TRUST */
-.trust-grid{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(230px,1fr));
-  gap:28px;
-}
-.trust-card{
-  background:#fff;
-  padding:36px 28px;
-  border-radius:14px;
-  box-shadow:0 10px 30px rgba(0,0,0,.06);
-}
-.trust-card h3{color:var(--blue);margin-bottom:10px;}
-.trust-card p{font-size:.95rem;color:#555;}
-
-/* IMPACT */
-.impact{
-  display:grid;
-  grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
-  gap:30px;
-  text-align:center;
-}
-.impact .card{
-  background:#fff;
-  padding:40px 20px;
-  border-radius:14px;
-  box-shadow:0 10px 30px rgba(0,0,0,.06);
-}
-.impact strong{font-size:2rem;color:var(--navy);}
-
-/* FINAL CTA */
-.final-cta{
-  background:linear-gradient(135deg,var(--navy),var(--blue));
-  color:#fff;
-  text-align:center;
-  padding:90px 20px;
-}
-
+:root{--bg:#050d1a;--bg2:#0a1830;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.1);--acc:#4da3ff;--acc2:#7c5cff;--cy:#2de2c5;--tx:#e8eefb;--mut:#98a8c4;color-scheme:dark}
+*{margin:0;padding:0;box-sizing:border-box;min-width:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:64px;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{font:400 17px/1.55 Inter,-apple-system,"SF Pro Display",Segoe UI,sans-serif;background:var(--bg);color:var(--tx);overflow-x:clip;-webkit-font-smoothing:antialiased;letter-spacing:-.011em}
+body.lock{overflow:hidden}
+img,svg,canvas{max-width:100%}
+h1,h2,h3{font-weight:700;letter-spacing:-.035em;line-height:1.05}
+a{color:inherit;text-decoration:none}
+section{padding:80px 22px;position:relative}
+.wrap{max-width:1120px;margin:auto}
+.c{text-align:center}
+h2{font-size:clamp(2.1rem,8.4vw,4rem);margin-bottom:16px}
+.lead{color:var(--mut);font-size:clamp(1.05rem,3.6vw,1.3rem);max-width:640px;margin:0 auto 48px;line-height:1.45}
+.g{background:linear-gradient(90deg,var(--acc),var(--acc2) 55%,var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+#bar{position:fixed;top:0;left:0;height:2px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2),var(--cy));z-index:2000}
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:1500;height:56px;display:flex;justify-content:space-between;align-items:center;padding:0 20px}
+nav:before{content:"";position:absolute;inset:0;z-index:-1;background:rgba(5,13,26,.72);backdrop-filter:saturate(180%) blur(20px);-webkit-backdrop-filter:saturate(180%) blur(20px);border-bottom:1px solid transparent;transition:border-color .3s}
+nav.s:before{border-color:var(--line)}
+.logo{display:flex;align-items:center;gap:10px;position:relative;z-index:1700}
+.logo img{height:32px;width:auto}
+.logo i{display:none;width:32px;height:32px;border-radius:9px;background:linear-gradient(135deg,var(--acc),var(--acc2));align-items:center;justify-content:center;font:700 1rem Inter;font-style:normal}
+.logo b{font-size:.98rem;font-weight:600}
+#mb{position:relative;z-index:1700;width:44px;height:44px;border:0;background:none;cursor:pointer}
+#mb span{position:absolute;left:12px;right:12px;height:1.5px;background:#fff;transition:.35s}
+#mb span:nth-child(1){top:19px}#mb span:nth-child(2){top:25px}
+#mb.x span:nth-child(1){top:22px;transform:rotate(45deg)}#mb.x span:nth-child(2){top:22px;transform:rotate(-45deg)}
+.links{position:fixed;inset:0;z-index:1600;display:flex;flex-direction:column;padding:92px 26px 40px;background:rgba(5,13,26,.98);opacity:0;visibility:hidden;transition:opacity .35s,visibility .35s}
+.links.open{opacity:1;visibility:visible}
+.links a{font-size:1.9rem;font-weight:600;letter-spacing:-.03em;padding:13px 0;border-bottom:1px solid var(--line);color:#fff}
+.links a.on{color:var(--acc)}
+.links .cta{margin-top:26px;border:0;text-align:center;border-radius:980px;font-size:1.1rem;padding:16px;background:linear-gradient(90deg,var(--acc),var(--acc2))}
+/* BUTTONS */
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:12px 28px;border-radius:980px;border:0;cursor:pointer;font:500 1.02rem Inter;letter-spacing:-.01em;color:#fff;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:transform .3s,box-shadow .3s,opacity .3s}
+.btn.o{background:transparent;border:1px solid rgba(255,255,255,.28)}
+.lnk{color:var(--acc);font-weight:500}
+.lnk:after{content:" ›"}
+.ba{display:flex;flex-direction:column;gap:12px;align-items:stretch;max-width:340px;margin:0 auto}
+/* HERO */
+#home{padding:112px 22px 20px;overflow:hidden}
+#home:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 90% 45% at 50% 62%,rgba(124,92,255,.22),transparent 70%),radial-gradient(ellipse 60% 30% at 15% 0,rgba(77,163,255,.14),transparent 70%)}
+.hero{position:relative;z-index:2;max-width:920px;margin:auto}
+.badge{display:inline-flex;gap:9px;align-items:center;padding:7px 15px;border:1px solid var(--line);border-radius:30px;background:var(--card);font-size:.82rem;color:var(--mut);margin-bottom:22px}
+.badge:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cy);box-shadow:0 0 10px var(--cy);animation:p 1.8s infinite}
+@keyframes p{50%{opacity:.3}}
+h1{font-size:clamp(2.6rem,11.4vw,6.4rem);margin-bottom:20px;line-height:1}
+#tw{display:block;min-height:1.1em;padding-bottom:.08em}
+#tw:after{content:"";display:inline-block;width:3px;height:.85em;background:var(--cy);margin-left:4px;vertical-align:-.06em;animation:p 1s infinite}
+.hero>p{color:var(--mut);font-size:clamp(1.05rem,3.8vw,1.35rem);max-width:640px;margin:0 auto 30px;line-height:1.45}
+.tr{display:flex;flex-wrap:wrap;justify-content:center;gap:10px 22px;margin-top:26px;color:var(--mut);font-size:.9rem}
+.tr span:before{content:"";display:inline-block;width:6px;height:6px;border-radius:50%;background:var(--cy);margin-right:8px;box-shadow:0 0 8px var(--cy)}
+.stage{position:relative;max-width:640px;margin:18px auto 0;z-index:2}
+.gb{aspect-ratio:1;width:100%}
+#gl{width:100%;height:100%;display:block}
+.pl{position:absolute;left:50%;bottom:1%;transform:translateX(-50%);width:min(330px,92%);padding:14px 14px 6px;border-radius:20px;border:1px solid var(--line);background:rgba(10,24,48,.82);backdrop-filter:blur(20px);-webkit-backdrop-filter:blur(20px);text-align:left;box-shadow:0 30px 70px rgba(0,0,0,.45)}
+.ph{display:flex;align-items:center;gap:8px;font-weight:600;font-size:.82rem;margin-bottom:10px}
+.ph:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cy);box-shadow:0 0 10px var(--cy);animation:p 1.6s infinite}
+.pj{position:relative;display:flex;justify-content:space-between;align-items:center;gap:8px;padding:9px 12px;border:1px solid var(--line);border-radius:12px;background:var(--card);margin-bottom:7px;overflow:hidden;font-size:.82rem;font-weight:500}
+.pj em{font-style:normal;font-size:.68rem;padding:3px 10px;border-radius:20px;background:rgba(77,163,255,.18);color:#9dc4ff;white-space:nowrap}
+.pj i{position:absolute;left:0;bottom:0;height:2px;background:linear-gradient(90deg,var(--acc),var(--cy));transition:width .9s}
+.ld{animation:up 1.1s both cubic-bezier(.2,.8,.2,1)}.d1{animation-delay:.1s}.d2{animation-delay:.22s}.d3{animation-delay:.34s}.d4{animation-delay:.5s}
+@keyframes up{from{opacity:0;transform:translateY(28px)}}
+/* MARQUEE */
+.mq{overflow:hidden;padding:18px 0;border-block:1px solid var(--line);background:var(--bg2)}
+.mq div{display:flex;gap:48px;width:max-content;animation:m 34s linear infinite;color:var(--mut);font-weight:600;font-size:1rem}
+.mq span:before{content:"";display:inline-block;width:5px;height:5px;border-radius:50%;background:var(--acc2);margin-right:48px;vertical-align:middle}
+@keyframes m{to{transform:translateX(-50%)}}
+/* STATS */
+.sbd{display:grid;grid-template-columns:1fr 1fr;gap:34px 12px;text-align:center}
+.sbd b{display:block;font-size:clamp(2.8rem,12vw,5.2rem);font-weight:700;letter-spacing:-.04em;line-height:1;background:linear-gradient(180deg,#fff,#8ab4ff);-webkit-background-clip:text;background-clip:text;color:transparent}
+.sbd span{color:var(--mut);font-size:.95rem}
+.stmt{font-size:clamp(1.7rem,6.6vw,3.6rem);font-weight:700;letter-spacing:-.035em;line-height:1.15;max-width:1000px;margin:auto;text-align:center}
+.stmt span{color:rgba(255,255,255,.18);transition:color .5s}.stmt span.on{color:#fff}
+/* TILES */
+.grid{display:grid;grid-template-columns:1fr;gap:14px}
+.card{background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:28px;padding:30px 26px;position:relative;overflow:hidden;transition:transform .5s cubic-bezier(.2,.8,.2,1),border-color .4s}
+.ic{width:50px;height:50px;border-radius:15px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:flex;align-items:center;justify-content:center;margin-bottom:20px}
+.ic svg{width:25px;height:25px;stroke:#fff;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.card h3{font-size:1.45rem;margin-bottom:9px}
+.card p,.card li{color:var(--mut);font-size:1rem;line-height:1.5}
+.card ul{margin:14px 0 0;list-style:none}
+.card li{padding:4px 0 4px 24px;position:relative}
+.card li:before{content:"";position:absolute;left:3px;top:11px;width:10px;height:6px;border-left:2px solid var(--cy);border-bottom:2px solid var(--cy);transform:rotate(-45deg)}
+.big h3{font-size:clamp(1.8rem,6vw,2.5rem)}.big p{font-size:1.05rem}
+.role{border-left:3px solid var(--acc)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-top:30px}
+.chips span{padding:9px 17px;border:1px solid var(--line);border-radius:30px;background:var(--card);font-size:.92rem;color:var(--mut)}
+/* ABOUT */
+.ab{display:grid;gap:44px}
+.tabs{display:inline-flex;gap:4px;padding:4px;border:1px solid var(--line);border-radius:980px;background:var(--card);margin-bottom:16px}
+.tabs button{padding:9px 20px;min-height:42px;border-radius:980px;border:0;background:none;color:var(--mut);cursor:pointer;font:500 .93rem Inter}
+.tabs button.on{background:#fff;color:#050d1a}
+.tp{display:none;color:var(--mut);font-size:1.1rem;line-height:1.5}
+.tp.on{display:block;animation:f .5s}
+@keyframes f{from{opacity:0;transform:translateY(8px)}}
+.orb{aspect-ratio:1;width:min(280px,76%);margin:24px auto;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,var(--acc),var(--acc2) 55%,#150b3a);box-shadow:0 0 90px rgba(124,92,255,.5);display:flex;align-items:center;justify-content:center;text-align:center;padding:24px;font-weight:700;font-size:1.45rem;letter-spacing:-.03em;line-height:1.2;animation:fl 7s ease-in-out infinite}
+.orb:before,.orb:after{content:"";position:absolute;inset:-20px;border:1px dashed rgba(255,255,255,.25);border-radius:50%;animation:sp 24s linear infinite}
+.orb:after{inset:-42px;animation-direction:reverse;border-color:rgba(45,226,197,.3)}
+@keyframes sp{to{transform:rotate(360deg)}}@keyframes fl{50%{transform:translateY(-12px)}}
+/* PROCESS */
+.tl{position:relative;display:grid;gap:28px;text-align:left}
+.tl:before{content:"";position:absolute;left:23px;top:12px;bottom:12px;width:2px;background:linear-gradient(var(--acc),var(--cy));opacity:.35}
+.st{display:flex;gap:18px;position:relative}
+.st i{width:48px;height:48px;border-radius:50%;flex:none;background:var(--bg2);border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;font:700 1rem Inter;font-style:normal;box-shadow:0 0 24px rgba(77,163,255,.4)}
+.st h3{font-size:1.1rem;margin-bottom:3px;letter-spacing:-.02em;line-height:1.25}
+.st p{color:var(--mut);font-size:.95rem;line-height:1.45}
+/* PATHS / CTA */
+.pth .card{padding:38px 28px;display:flex;flex-direction:column;align-items:flex-start;text-align:left}
+.pth h3{font-size:clamp(1.9rem,6vw,2.6rem)}.pth p{margin-bottom:26px}.pth .btn{width:100%;margin-top:auto}
+.cta-box{margin-top:28px;text-align:center;padding:44px 22px;border-radius:28px;background:linear-gradient(135deg,rgba(77,163,255,.15),rgba(124,92,255,.18));border:1px solid var(--line)}
+.cta-box h3{font-size:clamp(1.7rem,6vw,2.2rem);margin-bottom:10px}.cta-box p{color:var(--mut);margin-bottom:24px}
+.cta-box .ba{max-width:340px}
+.mega{text-align:center;padding:76px 22px;border-radius:34px;border:1px solid var(--line);background:radial-gradient(ellipse at 50% 140%,rgba(124,92,255,.55),transparent 62%),var(--card)}
+.mega h2{font-size:clamp(2.3rem,9.4vw,5rem);margin:0 auto 28px;max-width:820px}
+/* FAQ */
+.fq{max-width:820px;margin:auto;text-align:left}
+.fq details{border-bottom:1px solid var(--line);padding:22px 4px}
+.fq summary{cursor:pointer;font-weight:600;font-size:1.12rem;letter-spacing:-.02em;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px}
+.fq summary::-webkit-details-marker{display:none}
+.fq summary:after{content:"+";color:var(--acc);font-size:1.7rem;font-weight:400;line-height:1;transition:transform .3s;flex:none}
+.fq details[open] summary:after{transform:rotate(45deg)}
+.fq p{color:var(--mut);margin-top:12px}
+/* CONTACT */
+.ct{display:grid;gap:30px;text-align:left}
+.info p{margin-bottom:20px;color:var(--mut)}
+.info b{color:#fff;display:block;font-weight:600}
+.info a{color:var(--acc);word-break:break-word}
+form{background:linear-gradient(165deg,rgba(255,255,255,.07),rgba(255,255,255,.02));border:1px solid var(--line);border-radius:28px;padding:26px 22px}
+input,textarea{width:100%;padding:15px 16px;margin-bottom:14px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:14px;color:#fff;font:16px Inter;outline:none;transition:.25s}
+input:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 4px rgba(77,163,255,.18)}
+textarea{height:130px;resize:vertical}
+form .btn{width:100%}
+#ok{display:none;margin-top:14px;color:var(--cy);text-align:center}
 /* FOOTER */
-footer{
-  background:#081425;
-  color:#ccc;
-  padding:60px 8% 30px;
+footer{background:#030913;border-top:1px solid var(--line);padding:56px 22px calc(26px + env(safe-area-inset-bottom,0px))}
+.fg{display:grid;gap:34px;color:var(--mut);font-size:.95rem;max-width:1120px;margin:auto}
+footer h4{color:#fff;margin-bottom:10px;font-weight:600;font-size:1rem}
+footer a{display:block;padding:5px 0}
+.so{display:flex;gap:12px;margin-top:16px}
+.so a{width:44px;height:44px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;padding:0}
+.so img{width:18px;filter:invert(1)}
+.fb{text-align:center;margin:36px auto 0;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:.85rem;max-width:1120px}
+#up{position:fixed;right:16px;bottom:calc(16px + env(safe-area-inset-bottom,0px));width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:rgba(10,24,48,.85);color:#fff;font-size:18px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s;z-index:1400}
+#up.v{opacity:1;pointer-events:auto}
+.rv{opacity:0;transform:translateY(32px) scale(.985);transition:opacity .9s cubic-bezier(.2,.8,.2,1),transform .9s cubic-bezier(.2,.8,.2,1)}
+.rv.show{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+@media(hover:hover){.card:hover{transform:translateY(-6px);border-color:rgba(77,163,255,.5)}.btn:hover{transform:scale(1.03);box-shadow:0 12px 40px rgba(124,92,255,.5)}.btn.o:hover{border-color:var(--acc);box-shadow:none}.lnk:hover{text-decoration:underline}footer a:hover,.links a:hover{color:#fff}}
+@media(min-width:640px){.ba{flex-direction:row;justify-content:center;max-width:none;align-items:center}.grid{grid-template-columns:repeat(2,1fr)}.sbd{gap:34px}.pth{display:grid;grid-template-columns:1fr 1fr;gap:14px}.pth .btn{width:auto}.cta-box .btn{width:auto}}
+@media(min-width:900px){
+section{padding:130px 6%}
+nav{padding:0 max(6%,calc((100vw - 1120px)/2))}
+#mb{display:none}
+.links{position:static;flex-direction:row;align-items:center;gap:4px;padding:0;background:none;opacity:1;visibility:visible}
+.links a{font-size:.84rem;font-weight:500;padding:8px 14px;border:0;color:#cfd9ee;border-radius:30px}
+.links a:hover{background:var(--card)}
+.links .cta{margin:0 0 0 8px;padding:8px 18px;font-size:.84rem;color:#fff}
+#home{padding-top:150px}
+.stage{margin-top:30px}
+.sbd{grid-template-columns:repeat(4,1fr)}
+.grid.f4{grid-template-columns:repeat(4,1fr)}.grid.f3{grid-template-columns:repeat(3,1fr)}
+.ab{grid-template-columns:1.1fr .9fr;gap:70px;align-items:center;text-align:left}.ab .c{text-align:left}.ab .lead{margin-left:0}
+.card{padding:38px 34px}.big{padding:48px 42px;min-height:300px}
+.tl{grid-template-columns:repeat(5,1fr);gap:20px;text-align:center}
+.tl:before{left:10%;right:10%;top:24px;bottom:auto;width:auto;height:2px}
+.st{flex-direction:column;align-items:center;gap:18px}
+.pth .card{padding:56px 46px;min-height:340px}
+.ct{grid-template-columns:1fr 1.2fr;gap:44px}form{padding:36px}
+.fg{grid-template-columns:2fr 1fr 1fr 1fr;gap:44px}
+.mega{padding:120px 40px}
 }
-.footer-grid{
-  display:grid;
-  grid-template-columns:2fr 1fr 1fr;
-  gap:40px;
-}
-footer h4{color:#fff;margin-bottom:14px;}
-footer a{color:#ccc;text-decoration:none;display:block;margin-bottom:8px;}
-footer a:hover{color:#fff;}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
 
-.social-links{display:flex;gap:14px;margin-top:14px;}
-.social-links a{
-  width:38px;height:38px;
-  background:#122544;
-  border-radius:50%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-}
-.social-links img{width:18px;}
+/* TERMS & DEVICE FIT */
+.cons{font-size:.82rem;color:var(--mut);line-height:1.5;margin:-2px 0 14px}
+.cons a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+.fl a{display:block;padding:5px 0}
+@media(max-width:380px){section{padding:64px 16px}.tm details{padding:0 14px}.tm summary{font-size:.98rem;gap:10px}.btn{padding:12px 20px}.logo b{font-size:.9rem}}
+@media(min-width:640px) and (max-width:899px){.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}section{padding:100px 6%}}
+@media(max-height:520px) and (orientation:landscape){#home{padding-top:84px}.links{overflow-y:auto;padding-top:76px}.links a{font-size:1.3rem;padding:9px 0}}
+@media(min-width:1500px){.wrap,.tm{max-width:1240px}.tm{max-width:920px}.fb{max-width:1240px}}
+nav{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+@media print{nav,#bar,#up,#gl,.stage{display:none!important}body{background:#fff;color:#000}}
+.pw{display:inline-flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 14px;margin-top:34px;padding:12px 22px;border:1px solid var(--line);border-radius:30px;background:var(--card);color:var(--mut);font-size:.9rem;max-width:100%}
+.pw b{color:#fff;font-weight:600;display:inline-flex;align-items:center;gap:9px}
+.pw b:before{content:"";width:7px;height:7px;border-radius:50%;background:var(--cy);box-shadow:0 0 10px var(--cy)}
+.card a.lnk2,.pw a.lnk2{color:var(--acc);text-decoration:underline;text-underline-offset:3px}
 
-.footer-bottom{
-  text-align:center;
-  margin-top:35px;
-  border-top:1px solid rgba(255,255,255,.08);
-  padding-top:18px;
-  opacity:.75;
+/* ===== PAGES (single-file router) ===== */
+.view{display:none}.view.on{display:block}
+.lp header.lph{padding:112px 22px 40px;text-align:center;position:relative;overflow:hidden}
+.lp header.lph:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0,rgba(124,92,255,.22),transparent 70%)}
+.lp .lph>*{position:relative}
+.lp .badge{margin-bottom:20px}
+.lp .lph h1{font-size:clamp(2.3rem,9vw,4.4rem);margin-bottom:14px;line-height:1.05}
+.lp .lph p.sub{color:var(--mut);max-width:640px;margin:0 auto 20px;font-size:clamp(1rem,3.4vw,1.2rem);line-height:1.5}
+.lp .meta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;color:var(--mut);font-size:.88rem}
+.lp .meta span{padding:6px 14px;border:1px solid var(--line);border-radius:30px;background:var(--card)}
+.lp .doc{max-width:1120px;margin:0 auto;padding:10px 22px 80px;display:grid;gap:26px}
+.lp .toc{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:0 18px}
+.lp .toc summary{cursor:pointer;list-style:none;font-weight:600;padding:16px 0;min-height:52px;display:flex;justify-content:space-between;align-items:center}
+.lp .toc summary::-webkit-details-marker{display:none}
+.lp .toc summary:after{content:"+";color:var(--acc);font-size:1.5rem;font-weight:400}
+.lp .toc[open] summary:after{content:"–"}
+.lp .toc ol{list-style:none;padding:0 0 14px;counter-reset:t}
+.lp .toc li a{display:flex;gap:10px;padding:8px 0 8px 10px;color:var(--mut);font-size:.93rem;line-height:1.35;border-left:2px solid transparent;cursor:pointer}
+.lp .toc li a:before{counter-increment:t;content:counter(t) ".";color:var(--acc);min-width:1.6em}
+.lp .toc li a.on{color:#fff;border-left-color:var(--cy)}
+.lp .sec{padding:0 0 34px;margin-bottom:34px;border-bottom:1px solid var(--line);scroll-margin-top:84px}
+.lp .sec:last-of-type{border-bottom:0;margin-bottom:0}
+.lp .art h2{font-size:clamp(1.35rem,4.6vw,1.8rem);margin-bottom:14px;display:flex;gap:12px;align-items:baseline;line-height:1.15}
+.lp .art h2 span{color:var(--acc);font-size:.8em;flex:none}
+.lp .art p,.lp .art li{color:var(--mut);line-height:1.7}
+.lp .art p+p,.lp .art p+ul,.lp .art ul+p{margin-top:12px}
+.lp .art ul{padding-left:22px}.lp .art li{margin-bottom:7px}
+.lp .art strong{color:#fff;font-weight:600}
+.lp .art p a,.lp .art li a{color:var(--acc);text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+.lp .note{margin-top:14px;padding:16px 18px;border-radius:16px;border:1px solid rgba(77,163,255,.35);background:linear-gradient(135deg,rgba(77,163,255,.12),rgba(124,92,255,.14));color:var(--tx)!important}
+.lp .note strong{color:var(--cy)}
+.lp .end{margin-top:36px;padding:28px 22px;border-radius:24px;text-align:center;border:1px solid var(--line);background:linear-gradient(135deg,rgba(77,163,255,.14),rgba(124,92,255,.18))}
+.lp .end p{color:var(--mut)}
+.lp .end .ba{margin-top:18px}
+@media(min-width:900px){
+.lp header.lph{padding:140px 6% 50px}
+.lp .doc{grid-template-columns:260px 1fr;gap:56px;padding:20px 6% 110px}
+.lp .toc{position:sticky;top:80px;align-self:start;padding:0 20px 8px;max-height:calc(100vh - 110px);overflow:auto}
+.lp .toc summary{pointer-events:none;cursor:default}.lp .toc summary:after{display:none}
 }
-
-@media(max-width:768px){
-  header h1{font-size:2.1rem;}
-  .footer-grid{grid-template-columns:1fr;text-align:center;}
-  .social-links{justify-content:center;}
-}
-
-/* SCROLL ANIMATION */
-.reveal{opacity:0;transform:translateY(40px);transition:.9s ease;}
-.reveal.show{opacity:1;transform:none;}
-
-/* WHATSAPP */
-.whatsapp{
-  position:fixed;
-  right:20px;
-  bottom:20px;
-  width:60px;height:60px;
-  background:#25D366;
-  border-radius:50%;
-  display:flex;
-  align-items:center;
-  justify-content:center;
-  box-shadow:0 8px 20px rgba(0,0,0,.3);
-  z-index:999;
-}
-.whatsapp img{width:34px;}
+@media(max-width:380px){.lp .doc,.lp header.lph{padding-left:16px;padding-right:16px}}
+@media(min-width:1500px){.lp .doc{max-width:1240px}}
 </style>
 </head>
-
 <body>
+<div id="bar"></div>
 
-<nav>
-  <div class="logo-wrap">
-    <img src="assets/images/logo.png" alt="Logo">
-    <span class="logo-text">TARA Talent Solutions</span>
-  </div>
-
-  <div class="menu-btn" onclick="toggleMenu()">☰</div>
-
-  <div class="nav-links" id="navLinks">
-    <a href="index.html" class="active">Home</a>
-    <a href="about.html">About</a>
-    <a href="services.html">Services</a>
-    <a href="careers.html">Careers</a>
-    <a href="contact.html">Contact</a>
+<nav id="nav">
+  <a href="#home" class="logo"><img src="assets/images/logo.png" alt="TARA logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><i>T</i><b>TARA Talent Solutions</b></a>
+  <button id="mb" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  <div class="links" id="lk">
+    <a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#industries">Industries</a><a href="#careers">Careers</a><a href="#contact" class="cta">Contact</a>
   </div>
 </nav>
 
-<div class="nav-space"></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="i-globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c3 3 3 15 0 18M12 3c-3 3-3 15 0 18"/></symbol>
+<symbol id="i-building" viewBox="0 0 24 24"><path d="M4 21V5l8-2v18M12 8h8v13M8 8h1M8 12h1M8 16h1M16 12h1M16 16h1M2 21h20"/></symbol>
+<symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+<symbol id="i-rocket" viewBox="0 0 24 24"><path d="M5 19c0-4 2-7 7-12 3-3 7-3 8-3 0 1 0 5-3 8-5 5-8 7-12 7zM9 15l-4 4M14 10h.01"/></symbol>
+<symbol id="i-users" viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.5"/><path d="M2 20c0-4 3-6 7-6s7 2 7 6M16 4.5a3.5 3.5 0 010 7M18 14c2.5.6 4 2.4 4 6"/></symbol>
+<symbol id="i-crown" viewBox="0 0 24 24"><path d="M3 8l4 4 5-7 5 7 4-4-2 11H5z"/></symbol>
+<symbol id="i-cap" viewBox="0 0 24 24"><path d="M2 9l10-5 10 5-10 5zM6 11v5c3 2 9 2 12 0v-5"/></symbol>
+<symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V4M4 20h16M8 16v-4M12 16V8M16 16v-7"/></symbol>
+<symbol id="i-code" viewBox="0 0 24 24"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></symbol>
+<symbol id="i-bank" viewBox="0 0 24 24"><path d="M3 10l9-6 9 6M5 10v8M9 10v8M15 10v8M19 10v8M3 21h18"/></symbol>
+<symbol id="i-trend" viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 8-8M15 7h6v6"/></symbol>
+<symbol id="i-factory" viewBox="0 0 24 24"><path d="M3 21V10l6 4V10l6 4V6h4v15zM3 21h18"/></symbol>
+<symbol id="i-lock" viewBox="0 0 24 24"><path d="M5 11h14v10H5zM8 11V8a4 4 0 018 0v3"/></symbol>
+<symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></symbol>
+</defs></svg>
+<div id="v-home" class="view on">
 
-<header>
-  <div class="reveal">
-    <h1>Connecting Talent with Opportunity</h1>
-    <p>A next-generation recruitment & hiring consultancy helping organizations grow across India.</p>
-    <a href="services.html" class="btn">Our Services</a>
-    <a href="contact.html" class="btn outline">Get in Touch</a>
+<section id="home" class="c">
+  <div class="hero">
+    <div class="badge ld">Hiring across 28+ cities in India</div>
+    <h1 class="ld d1">Hire the talent that builds<span class="g" id="tw"></span></h1>
+    <p class="ld d2">TARA Talent Solutions is a cloud-based recruitment consultancy that uses advanced AI to help organizations across India find, assess and onboard the right people, from first hires to leadership teams.</p>
+    <div class="ba ld d3"><a href="#contact" class="btn">Talk to our team</a><a href="#services" class="lnk">Explore services</a></div>
+    <div class="tr ld d3"><span>PAN India reach</span><span>Ethical hiring</span><span>Confidential search</span><span>Cloud-based AI hiring</span></div>
   </div>
-</header>
-
-<section class="light reveal">
-  <h2>Why Organizations Trust TARA</h2>
-  <p class="sub">Built on credibility, scale, and long-term partnerships.</p>
-
-  <div class="trust-grid">
-    <div class="trust-card reveal"><h3>PAN India Reach</h3><p>Deep hiring presence across metro cities and emerging hubs.</p></div>
-    <div class="trust-card reveal"><h3>Enterprise-Grade Hiring</h3><p>Structured, compliant recruitment frameworks built for scale.</p></div>
-    <div class="trust-card reveal"><h3>Industry Expertise</h3><p>IT, Non-IT, Corporate, Sales & Leadership hiring.</p></div>
-    <div class="trust-card reveal"><h3>Future-Focused Approach</h3><p>Talent strategies aligned with long-term business growth.</p></div>
+  <div class="stage ld d4">
+    <div class="gb"><canvas id="gl" aria-hidden="true"></canvas></div>
+    <div class="pl">
+      <div class="ph">Live hiring pipeline</div>
+      <div class="pj"><span>Senior Developer</span><em></em><i></i></div>
+      <div class="pj"><span>Sales Manager</span><em></em><i></i></div>
+      <div class="pj"><span>HR Lead</span><em></em><i></i></div>
+    </div>
   </div>
 </section>
 
-<section class="reveal">
-  <h2>Our Impact at a Glance</h2>
-  <p class="sub">Numbers that build trust.</p>
+<div class="mq"><div id="mqi"></div></div>
 
-  <div class="impact">
-    <div class="card"><strong>10+</strong><br>Years Experience</div>
-    <div class="card"><strong>250+</strong><br>Organizations</div>
-    <div class="card"><strong>5000+</strong><br>Placements</div>
-    <div class="card"><strong>28+</strong><br>Cities Served</div>
+<section style="padding-bottom:30px"><div class="wrap"><div class="sbd rv">
+  <div><b data-n="10">0</b><span>Years of experience</span></div><div><b data-n="250">0</b><span>Organizations served</span></div><div><b data-n="5000">0</b><span>Successful placements</span></div><div><b data-n="28">0</b><span>Cities covered</span></div>
+</div></div></section>
+
+<section><div class="wrap"><p class="stmt" id="st">Great companies are built by great people. We find them with integrity, transparency and accountability, in every city across India.</p></div></section>
+
+<section id="about">
+  <div class="wrap ab">
+    <div class="rv c">
+      <h2>A recruitment partner built for the <span class="g">future of work</span></h2>
+      <p class="lead" style="margin-bottom:26px">We help organizations build high-performance teams and help professionals grow long-term careers, with ethical, transparent and scalable hiring.</p>
+      <div class="tabs"><button class="on" data-t="0">Mission</button><button data-t="1">Vision</button><button data-t="2">Values</button></div>
+      <div class="tp on">Deliver intelligent, ethical and scalable hiring solutions that match the right people to the right roles.</div>
+      <div class="tp">Become one of India's most trusted future-focused talent partners.</div>
+      <div class="tp">Integrity, transparency, accountability and long-term partnerships.</div>
+    </div>
+    <div class="rv"><div class="orb">Talent.<br>Technology.<br>Trust.</div></div>
   </div>
 </section>
 
-<section class="final-cta reveal">
-  <h2>Let’s Build the Future Workforce</h2>
-  <a href="contact.html" class="btn">Contact Us</a>
+<section id="why" style="background:var(--bg2)">
+  <div class="wrap c">
+    <h2 class="rv">Why organizations <span class="g">trust TARA</span></h2>
+    <p class="lead rv">Credibility, scale and long-term partnership in every mandate.</p>
+    <div class="grid f4" style="text-align:left">
+      <div class="card rv"><div class="ic"><svg><use href="#i-globe"/></svg></div><h3>PAN India reach</h3><p>Deep hiring presence across metro cities and emerging hubs.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-building"/></svg></div><h3>Enterprise-grade hiring</h3><p>Structured, compliant recruitment frameworks built for scale.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-target"/></svg></div><h3>Industry expertise</h3><p>IT, Non-IT, corporate, sales and leadership hiring under one roof.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-rocket"/></svg></div><h3>Future-focused approach</h3><p>Cloud-based, AI-powered talent strategies aligned with your long-term business growth.</p></div>
+    </div>
+  </div>
 </section>
 
-<footer>
-  <div class="footer-grid">
-    <div>
-      <h4>TARA Talent Solutions</h4>
-      A future-ready recruitment & hiring consultancy serving organizations across India.
-      <div class="social-links">
-        <a href="https://www.linkedin.com/company/taratalentsolutions." target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png"></a>
-        <a href="https://youtube.com/@taratalentsolutions" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png"></a>
-        <a href="https://www.instagram.com/taratalentsolutions" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png"></a>
-        <a href="https://www.facebook.com/share/1P383zHh2t/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png"></a>
+<section id="services">
+  <div class="wrap c">
+    <h2 class="rv">Our <span class="g">services</span></h2>
+    <p class="lead rv">End-to-end recruitment and talent solutions designed for scale, precision and long-term success.</p>
+    <div class="grid" style="text-align:left">
+      <div class="card big rv"><div class="ic"><svg><use href="#i-users"/></svg></div><h3>Recruitment &amp; Hiring</h3><p>Permanent, contract and bulk hiring across IT, Non-IT, corporate, sales and operations roles.</p><ul><li>Permanent staffing</li><li>Contract and bulk hiring</li></ul></div>
+      <div class="card big rv"><div class="ic"><svg><use href="#i-crown"/></svg></div><h3>Executive Search</h3><p>Confidential leadership hiring aligned with your strategy and culture.</p><ul><li>CXO and senior leadership</li><li>Confidential mandates</li></ul></div>
+      <div class="card big rv"><div class="ic"><svg><use href="#i-cap"/></svg></div><h3>Campus &amp; Early Careers</h3><p>Structured fresher and campus hiring programs that build future-ready talent pipelines.</p><ul><li>Campus drives</li><li>Fresher programs</li></ul></div>
+      <div class="card big rv"><div class="ic"><svg><use href="#i-chart"/></svg></div><h3>HR &amp; Talent Consulting</h3><p>Advisory support for workforce planning, hiring strategy and process optimization.</p><ul><li>Workforce planning</li><li>Hiring process design</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="ai" style="background:var(--bg2)">
+  <div class="wrap c">
+    <h2 class="rv">Cloud-based. <span class="g">AI-powered hiring.</span></h2>
+    <p class="lead rv">We combine a cloud-first way of working with advanced AI, so hiring is faster, more consistent and always led by people.</p>
+    <div class="grid f4" style="text-align:left">
+      <div class="card rv"><div class="ic"><svg><use href="#i-globe"/></svg></div><h3>Cloud-based operations</h3><p>We run fully on the cloud across PAN India: secure, scalable and available wherever our clients and candidates are.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-rocket"/></svg></div><h3>AI-powered hiring</h3><p>Our workflows use advanced AI to review resumes, match profiles to roles and prepare shortlist summaries.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-users"/></svg></div><h3>People make the decisions</h3><p>AI supports our recruiters, it does not replace them. Our team reviews every shortlist and takes the final call.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-lock"/></svg></div><h3>Privacy first</h3><p>Your data is handled as described in our <a class="lnk2" href="#privacy">Privacy Policy</a>, and you can always ask for human review.</p></div>
+    </div>
+    <div class="pw rv"><b>Cloud-based AI hiring</b><span>AI use is explained in our <a class="lnk2" href="#terms">Terms</a> and <a class="lnk2" href="#privacy">Privacy Policy</a>.</span></div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap c">
+    <h2 class="rv">Our hiring <span class="g">process</span></h2>
+    <p class="lead rv">A structured, transparent and results-driven approach to talent acquisition.</p>
+    <div class="tl">
+      <div class="st rv"><i>1</i><div><h3>Requirement understanding</h3><p>We learn your roles, culture and goals.</p></div></div>
+      <div class="st rv"><i>2</i><div><h3>Talent mapping &amp; sourcing</h3><p>We map the market and reach the right pool.</p></div></div>
+      <div class="st rv"><i>3</i><div><h3>AI screening &amp; shortlisting</h3><p>AI-assisted screening plus human review, so only relevant profiles reach you.</p></div></div>
+      <div class="st rv"><i>4</i><div><h3>Interview coordination</h3><p>Smooth scheduling and feedback loops.</p></div></div>
+      <div class="st rv"><i>5</i><div><h3>Offer &amp; onboarding</h3><p>Support until the candidate joins.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="industries">
+  <div class="wrap c">
+    <h2 class="rv">Industries we <span class="g">hire for</span></h2>
+    <p class="lead rv">Specialist recruiters for the sectors that move India's economy.</p>
+    <div class="grid f4" style="text-align:left">
+      <div class="card rv"><div class="ic"><svg><use href="#i-code"/></svg></div><h3>IT &amp; Technology</h3><p>Developers, data, cloud, QA and product teams.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-bank"/></svg></div><h3>BFSI &amp; Corporate</h3><p>Finance, HR, admin and back-office functions.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-trend"/></svg></div><h3>Sales &amp; Marketing</h3><p>Field sales, inside sales and growth roles.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-factory"/></svg></div><h3>Operations &amp; Manufacturing</h3><p>Supply chain, plant and process roles.</p></div>
+    </div>
+    <div class="chips rv"><span>Developers</span><span>Data &amp; Cloud</span><span>QA</span><span>Product</span><span>Finance</span><span>HR &amp; Admin</span><span>Inside Sales</span><span>Field Sales</span><span>Supply Chain</span><span>Leadership</span><span>Freshers</span></div>
+  </div>
+</section>
+
+<section id="promise" style="background:var(--bg2)">
+  <div class="wrap c">
+    <h2 class="rv">How we <span class="g">work with you</span></h2>
+    <p class="lead rv">The standards every mandate is handled by.</p>
+    <div class="grid f4" style="text-align:left">
+      <div class="card rv"><div class="ic"><svg><use href="#i-lock"/></svg></div><h3>Confidential</h3><p>Leadership and sensitive mandates stay private.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-clock"/></svg></div><h3>Prompt replies</h3><p>Every enquiry answered within 24 working hours.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-shield"/></svg></div><h3>Ethical hiring</h3><p>Transparent, honest and accountable at every step.</p></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-target"/></svg></div><h3>Relevant profiles</h3><p>Only qualified, relevant candidates reach you.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="paths">
+  <div class="wrap c">
+    <h2 class="rv">Whoever you are, <span class="g">we start here</span></h2>
+    <p class="lead rv">Two journeys, one commitment: the right match.</p>
+    <div class="pth grid">
+      <div class="card rv"><div class="ic"><svg><use href="#i-building"/></svg></div><h3>For employers</h3><p>Tell us the role, the team and the timeline. We handle sourcing, screening and interview coordination until the offer is accepted.</p><a href="#contact" class="btn">Start hiring</a></div>
+      <div class="card rv"><div class="ic"><svg><use href="#i-users"/></svg></div><h3>For job seekers</h3><p>Share your resume once. We reach out when a role matches your skills and goals across IT, corporate, sales and operations.</p><a href="https://docs.google.com/forms/d/e/1FAIpQLSf8cRstfkl1I22shUwggO5lzrdnzYorSQbB6yZrXEgNksZ4Uw/viewform" target="_blank" rel="noopener" class="btn o">Upload resume</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="careers" style="background:var(--bg2)">
+  <div class="wrap c">
+    <h2 class="rv">Careers at <span class="g">TARA</span></h2>
+    <p class="lead rv">Build your career with a future-focused recruitment organization that values growth, learning and performance.</p>
+    <div class="grid f3" style="text-align:left;margin-bottom:34px">
+      <div class="card rv"><h3>Growth-oriented culture</h3><p>Clear learning paths, mentorship and exposure to diverse industries.</p></div>
+      <div class="card rv"><h3>Performance-driven rewards</h3><p>Transparent incentives, recognition and faster progression.</p></div>
+      <div class="card rv"><h3>Future-ready skills</h3><p>Work on cloud-based, AI-powered recruitment tools.</p></div>
+    </div>
+    <h3 class="rv" style="margin-bottom:18px;font-size:1.8rem">Current opportunities</h3>
+    <div class="grid f3" style="text-align:left">
+      <div class="card role rv"><h3>Recruitment Executive</h3><p>Source, screen and coordinate candidates across multiple roles.</p></div>
+      <div class="card role rv"><h3>Talent Acquisition Specialist</h3><p>Manage end-to-end hiring for assigned clients.</p></div>
+      <div class="card role rv"><h3>HR / Operations Intern</h3><p>Support recruitment operations and hiring coordination.</p></div>
+    </div>
+    <div class="cta-box rv">
+      <h3>Didn't find a suitable role?</h3>
+      <p>Share your resume and our team will reach out when an opportunity matches your profile.</p>
+      <div class="ba"><a class="btn" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSf8cRstfkl1I22shUwggO5lzrdnzYorSQbB6yZrXEgNksZ4Uw/viewform">Upload resume</a><a class="btn o" href="#contact">Contact HR team</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap c">
+    <h2 class="rv">Frequently asked <span class="g">questions</span></h2>
+    <p class="lead rv">Quick answers for employers and job seekers.</p>
+    <div class="fq rv">
+            <details><summary>Do you use AI in your hiring process?</summary><p>Yes. We operate on the cloud and use advanced AI tools to support resume screening, profile matching and shortlist summaries. Our recruiters review the results and make the final decisions.</p></details>
+      <details><summary>Is my data safe when AI is used?</summary><p>We handle your information as described in our Privacy Policy and send only what is needed for the task. You can ask for a person to review any AI-assisted assessment of your profile by emailing contact@taratalentsolutions.com.</p></details>
+      <details><summary>Which cities do you hire in?</summary><p>We operate PAN India, covering metro cities and emerging hubs across 28+ cities.</p></details>
+      <details><summary>Do you handle bulk and contract hiring?</summary><p>Yes. We support permanent, contract and bulk hiring across IT, Non-IT, sales and operations roles.</p></details>
+      <details><summary>Is executive search confidential?</summary><p>Yes. Leadership mandates are handled confidentially and aligned with your strategy and culture.</p></details>
+      <details><summary>How quickly will you respond to my enquiry?</summary><p>We reply within 24 working hours.</p></details>
+      <details><summary>How can I apply for a job through TARA?</summary><p>Use the Upload resume button in the Careers section and we will contact you when a role matches your profile.</p></details>
+    </div>
+  </div>
+</section>
+
+<section style="padding-top:10px"><div class="wrap"><div class="mega rv"><h2>Ready to build your <span class="g">dream team?</span></h2><a href="#contact" class="btn">Talk to our team</a></div></div></section>
+
+<section id="contact" style="background:var(--bg2)">
+  <div class="wrap c">
+    <h2 class="rv">Let's solve your <span class="g">hiring challenges</span></h2>
+    <p class="lead rv">Reach out for recruitment support, partnerships or career opportunities.</p>
+    <div class="ct">
+      <div class="info rv">
+        <p><b>Email</b><a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a></p>
+        <p><b>Careers</b><a href="mailto:careers@taratalentsolutions.com">careers@taratalentsolutions.com</a></p>
+        <p><b>Operations</b>PAN India (Remote)</p>
+        <p><b>Response time</b>Within 24 working hours</p>
       </div>
-    </div>
-
-    <div>
-      <h4>Quick Links</h4>
-      <a href="about.html">About</a>
-      <a href="services.html">Services</a>
-      <a href="careers.html">Careers</a>
-      <a href="contact.html">Contact</a>
-    </div>
-
-    <div>
-      <h4>Services</h4>
-      <a>Recruitment & Hiring</a>
-      <a>Executive Search</a>
-      <a>Campus Hiring</a>
-      <a>HR Consulting</a>
+      <form class="rv" id="cf" action="https://formspree.io/f/mzdznkgl" method="POST">
+        <input type="text" name="name" placeholder="Your full name" autocomplete="name" required>
+        <input type="email" name="email" placeholder="Your email address" autocomplete="email" required>
+        <input type="text" name="subject" placeholder="Subject">
+        <textarea name="message" placeholder="Your message" required></textarea>
+        <input type="hidden" name="_subject" value="New Contact Inquiry - TARA Talent Solutions">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <p class="cons">By sending this message, you agree to our <a href="#terms">Terms &amp; Conditions</a> and <a href="#privacy">Privacy Policy</a>.</p>
+        <button class="btn" type="submit">Send message</button>
+        <div id="ok">Thank you! We'll get back to you within 24 working hours.</div>
+      </form>
     </div>
   </div>
+</section>
 
-  <div class="footer-bottom">
-    © 2026 TARA Talent Solutions · PAN India
+</div><!-- /v-home -->
+
+<div id="v-terms" class="view lp">
+<header class="lph"><div class="badge">Legal</div><h1>Terms &amp; <span class="g">Conditions</span></h1><p class="sub">Please read these terms carefully before using our website and services.</p><div class="meta"><span>Last updated: 18 December 2026</span><span>Applies to the TARA Talent Solutions website</span></div></header>
+<main class="doc">
+<details class="toc"><summary>On this page</summary><ol><li><a data-go="terms-acceptance">Acceptance of Terms</a></li><li><a data-go="terms-definitions">Definitions</a></li><li><a data-go="terms-services">About Our Services</a></li><li><a data-go="terms-ai">AI-Assisted Recruitment</a></li><li><a data-go="terms-eligibility">Eligibility</a></li><li><a data-go="terms-submissions">Information You Submit</a></li><li><a data-go="terms-fraud">Recruitment Fraud Awareness</a></li><li><a data-go="terms-ip">Intellectual Property</a></li><li><a data-go="terms-feedback">Your Feedback</a></li><li><a data-go="terms-prohibited">Prohibited Uses</a></li><li><a data-go="terms-links">Links to Other Websites</a></li><li><a data-go="terms-disclaimer">Disclaimer</a></li><li><a data-go="terms-liability">Limitation of Liability</a></li><li><a data-go="terms-termination">Suspension and Termination</a></li><li><a data-go="terms-law">Governing Law and Disputes</a></li><li><a data-go="terms-general">General Provisions</a></li><li><a data-go="terms-changes">Changes to These Terms</a></li><li><a data-go="terms-contact">Contact Us</a></li></ol></details>
+<article class="art">
+<div class="sec" id="terms-acceptance"><h2><span>1.</span>Acceptance of Terms</h2><p>These Terms and Conditions (“Terms”) govern your access to and use of the TARA Talent Solutions website (the “Website” or “Service”). By accessing or using the Service, you agree to be bound by these Terms. If you do not agree with any part of them, please do not use the Service.</p><p>Your use of the Service is also subject to our <a href="#privacy">Privacy Policy</a>, which explains how we collect and use personal information.</p></div>
+<div class="sec" id="terms-definitions"><h2><span>2.</span>Definitions</h2><ul><li><strong>Company, We, Us, Our:</strong> TARA Talent Solutions, Indore, Madhya Pradesh, India.</li><li><strong>You:</strong> the individual, or the company or legal entity on whose behalf an individual, who accesses or uses the Service.</li><li><strong>Service / Website:</strong> this website, its content, forms and features.</li><li><strong>Device:</strong> any computer, mobile phone or tablet used to access the Service.</li><li><strong>Feedback:</strong> any suggestion, idea or comment you send us about the Service.</li></ul></div>
+<div class="sec" id="terms-services"><h2><span>3.</span>About Our Services</h2><p>TARA Talent Solutions is a cloud-based recruitment and hiring consultancy, using AI-assisted hiring, offering recruitment, executive search, campus hiring and HR consulting. This Website provides information about those services and lets employers and job seekers contact us or share their resume.</p><div class="note"><strong>Please note:</strong> Information on this Website is for general information only. Submitting an enquiry or resume does not create an employment relationship, a guarantee of an interview or placement, or a binding service agreement. Engagements with employer clients are governed by a separate written agreement.</div></div>
+<div class="sec" id="terms-ai"><h2><span>4.</span>AI-Assisted Recruitment</h2><p>TARA Talent Solutions operates on cloud-based systems and uses advanced artificial intelligence to support our hiring work, such as reviewing resumes, matching profiles to job requirements and preparing shortlisting summaries.</p><ul><li><strong>Support, not substitution:</strong> AI helps our recruiters work faster. Our team reviews AI-assisted results, and hiring decisions are made by people, not solely by automated means.</li><li><strong>Accuracy:</strong> AI output can be inaccurate or incomplete. It is not a guarantee of suitability, selection or rejection for any role.</li><li><strong>Fair use:</strong> you must not try to manipulate or bypass our AI-assisted screening, for example by adding hidden text, concealed instructions or misleading content to a resume or message. We may disregard or reject such submissions.</li><li><strong>Third-party providers:</strong> our AI and cloud services are provided by third parties. We may change or replace them at any time, and we are not responsible for their availability.</li><li><strong>Your data:</strong> information you submit may be processed using these tools as explained in our <a href="#privacy">Privacy Policy</a>.</li></ul><p>If you would like a person to review an AI-assisted assessment of your profile, email <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a>.</p></div>
+<div class="sec" id="terms-eligibility"><h2><span>5.</span>Eligibility</h2><p>You must be at least 18 years old to use the Service. By using it, you confirm that you meet this requirement and that you have the legal capacity to agree to these Terms. We do not knowingly accept enquiries or applications from anyone under 18.</p></div>
+<div class="sec" id="terms-submissions"><h2><span>6.</span>Information You Submit</h2><p>When you contact us or share your resume, you agree that:</p><ul><li>The information you provide is true, accurate, current and complete, and you have the right to share it.</li><li>You are responsible for the content you submit, including any third-party information included in your resume or message.</li><li>We may contact you using the details you provide to respond to your enquiry or to discuss relevant opportunities.</li><li>Your information will be handled as described in our <a href="#privacy">Privacy Policy</a>.</li></ul></div>
+<div class="sec" id="terms-fraud"><h2><span>7.</span>Recruitment Fraud Awareness</h2><p>Fraudsters sometimes misuse the names of genuine recruiters. Please be cautious of any message that asks you for money, a “registration”, “security deposit” or “processing” fee in the name of TARA Talent Solutions in exchange for a job.</p><p>Official communication from us comes from an email address ending in <strong>@taratalentsolutions.com</strong>. If you receive a suspicious message, please do not make any payment and report it to <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a>.</p></div>
+<div class="sec" id="terms-ip"><h2><span>8.</span>Intellectual Property</h2><p>The Service and its original content, features, design, text, graphics and logos are and will remain the exclusive property of the Company and its licensors. They are protected by copyright, trademark and other laws of India and other countries.</p><p>Our name, logo and trade dress may not be used in connection with any product or service without our prior written consent.</p></div>
+<div class="sec" id="terms-feedback"><h2><span>9.</span>Your Feedback</h2><p>If you send us Feedback, you assign to the Company all rights, title and interest in it. If that assignment is ineffective for any reason, you grant us a non-exclusive, perpetual, irrevocable, royalty-free, worldwide licence to use, reproduce, modify, distribute and otherwise exploit the Feedback without restriction.</p></div>
+<div class="sec" id="terms-prohibited"><h2><span>10.</span>Prohibited Uses</h2><p>You may use the Service only for lawful purposes. You agree not to:</p><ul><li>Break any applicable law or regulation, including the Information Technology Act, 2000.</li><li>Send spam or unsolicited promotional material through the Service or our forms.</li><li>Use bots, scrapers or other automated means to access the Service or collect data without our written permission.</li><li>Reverse engineer, decompile or try to derive the source code of the Service.</li><li>Attempt to gain unauthorised access to, interfere with, overload or disrupt the Service or its servers.</li><li>Introduce viruses, malware or other harmful material.</li><li>Impersonate the Company, its employees, or any other person or organisation.</li><li>Submit false, misleading or fraudulent information, or try to manipulate or bypass our AI-assisted screening, or harass, abuse or threaten any person.</li><li>Copy, resell or sublicense the Service, or use it to build a competing product, without our written permission.</li></ul><p>If you breach this section, we may suspend or terminate your access, remove related content and report the breach to the relevant authorities.</p></div>
+<div class="sec" id="terms-links"><h2><span>11.</span>Links to Other Websites</h2><p>The Service may link to third-party websites and services, including Google Forms and social media platforms (LinkedIn, YouTube, Instagram and Facebook). These are not owned or controlled by the Company. We have no control over, and accept no responsibility for, their content, privacy policies or practices, and we are not liable for any loss or damage arising from your use of them. Please read their terms and privacy policies before using them.</p></div>
+<div class="sec" id="terms-disclaimer"><h2><span>12.</span>Disclaimer</h2><p>The Service is provided on an “as is” and “as available” basis, without warranties of any kind. To the maximum extent permitted by law, we disclaim all express and implied warranties, including merchantability, fitness for a particular purpose and non-infringement.</p><p>We do not warrant that the Service will meet your requirements, be uninterrupted or error-free, or be free of viruses or other harmful components, or that information on it, including any AI-generated content, is always accurate, complete or current.</p></div>
+<div class="sec" id="terms-liability"><h2><span>13.</span>Limitation of Liability</h2><p>To the maximum extent permitted by law, the Company and its suppliers will not be liable for any special, incidental, indirect or consequential damages, including loss of profits, loss of data, business interruption or loss of privacy, arising from your use of, or inability to use, the Service.</p><p>Where liability cannot be excluded, our total liability and your exclusive remedy are limited to the amount you actually paid through the Service, or ₹100 if you have not paid anything. Nothing in these Terms limits any right you have under applicable consumer protection law that cannot be excluded.</p></div>
+<div class="sec" id="terms-termination"><h2><span>14.</span>Suspension and Termination</h2><p>We may suspend or terminate your access to the Service at any time, without prior notice or liability, for any reason, including if you breach these Terms. On termination, your right to use the Service ends immediately.</p></div>
+<div class="sec" id="terms-law"><h2><span>15.</span>Governing Law and Disputes</h2><p>These Terms are governed by the laws of India, without regard to conflict-of-law rules. If you have a concern or dispute, you agree to first try to resolve it informally by contacting us.</p><p>If a dispute cannot be resolved informally, the courts at Indore, Madhya Pradesh, India will have exclusive jurisdiction, without removing any right you may have under applicable consumer law.</p></div>
+<div class="sec" id="terms-general"><h2><span>16.</span>General Provisions</h2><ul><li><strong>Severability:</strong> if any provision of these Terms is held unenforceable, it will be interpreted to achieve its purpose to the greatest extent possible and the remaining provisions stay in force.</li><li><strong>Waiver:</strong> failure to exercise a right is not a waiver of that right.</li><li><strong>Entire agreement:</strong> these Terms and our Privacy Policy are the entire agreement between you and the Company regarding the Service.</li><li><strong>Language:</strong> if these Terms are translated, the English text prevails in the event of a dispute.</li></ul></div>
+<div class="sec" id="terms-changes"><h2><span>17.</span>Changes to These Terms</h2><p>We may modify or replace these Terms at any time. If a change is material, we will make reasonable efforts to give at least 30 days’ notice before it takes effect. By continuing to use the Service after changes take effect, you agree to the revised Terms. If you do not agree, please stop using the Service.</p></div>
+<div class="sec" id="terms-contact"><h2><span>18.</span>Contact Us</h2><p>If you have any questions about these Terms, please email us at <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a>. We reply within 24 working hours.</p></div>
+<div class="end"><p>Questions about this page? We reply within 24 working hours.</p><div class="ba"><a class="btn" href="mailto:contact@taratalentsolutions.com">Email us</a><a class="btn o" href="#privacy">Read Privacy Policy</a><a class="btn o" href="#home">Back to home</a></div></div>
+</article>
+</main>
+</div>
+<div id="v-privacy" class="view lp">
+<header class="lph"><div class="badge">Legal</div><h1>Privacy <span class="g">Policy</span></h1><p class="sub">How we collect, use and protect your personal information.</p><div class="meta"><span>Last updated: 18 December 2026</span><span>Applies to the TARA Talent Solutions website</span></div></header>
+<main class="doc">
+<details class="toc"><summary>On this page</summary><ol><li><a data-go="privacy-intro">Introduction</a></li><li><a data-go="privacy-collect">Information We Collect</a></li><li><a data-go="privacy-use">How We Use Your Information</a></li><li><a data-go="privacy-ai">AI-Assisted Hiring</a></li><li><a data-go="privacy-consent">Consent and Lawful Basis</a></li><li><a data-go="privacy-sharing">Who We Share Information With</a></li><li><a data-go="privacy-thirdparty">Third-Party Services and Links</a></li><li><a data-go="privacy-cookies">Cookies and Local Storage</a></li><li><a data-go="privacy-retention">How Long We Keep Information</a></li><li><a data-go="privacy-security">Data Security</a></li><li><a data-go="privacy-rights">Your Rights</a></li><li><a data-go="privacy-children">Children’s Privacy</a></li><li><a data-go="privacy-transfer">Data Storage and Transfers</a></li><li><a data-go="privacy-changes">Changes to This Policy</a></li><li><a data-go="privacy-contact">Contact and Grievances</a></li></ol></details>
+<article class="art">
+<div class="sec" id="privacy-intro"><h2><span>1.</span>Introduction</h2><p>TARA Talent Solutions (“We”, “Us”, “Our”), based in Indore, Madhya Pradesh, India, respects your privacy. This Privacy Policy explains what personal information we collect through this Website, why we collect it, how we use and protect it, and the choices you have. It is written in line with applicable Indian law, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023.</p><p>By using the Website and submitting your information, you agree to the practices described here. For the rules of using the Website, please read our <a href="#terms">Terms &amp; Conditions</a>.</p></div>
+<div class="sec" id="privacy-collect"><h2><span>2.</span>Information We Collect</h2><p><strong>Information you give us:</strong></p><ul><li><strong>Contact form:</strong> your name, email address, subject and message.</li><li><strong>Resume / job applications:</strong> the details you enter and files you upload through our Google Form, which may include your contact details, work history, education, skills and resume.</li><li><strong>Emails:</strong> any information you send us at our contact or careers email addresses.</li></ul><p><strong>Information collected automatically:</strong> like most websites, the servers that deliver this Website may log technical data such as your IP address, browser type, device type and the pages requested. We do not run advertising or analytics trackers on this Website.</p><p>We do not intentionally collect sensitive personal data such as financial account details, government ID numbers or health information through this Website. Please do not include them in your messages or resume.</p></div>
+<div class="sec" id="privacy-use"><h2><span>3.</span>How We Use Your Information</h2><ul><li>To respond to your enquiries and provide information about our services.</li><li>To review and assess your profile, including with AI-assisted tools, and contact you about suitable job opportunities.</li><li>To share your profile with prospective employer clients, with your consent, when a role may suit you.</li><li>To provide recruitment, executive search and consulting services to our clients.</li><li>To maintain, secure and improve the Website and prevent misuse or fraud.</li><li>To comply with legal obligations and respond to lawful requests.</li></ul></div>
+<div class="sec" id="privacy-ai"><h2><span>4.</span>AI-Assisted Hiring</h2><p>We operate on cloud-based systems and use advanced AI to help us review resumes, match profiles with job requirements and prepare shortlisting summaries.</p><ul><li><strong>What is processed:</strong> the information in your resume and application, and the details of the role being considered. We aim to send only what is needed for the task.</li><li><strong>Who processes it:</strong> our cloud and AI service providers act as our service providers and process the information only to deliver their services to us, under their commercial terms.</li><li><strong>Human review:</strong> AI supports our recruiters but does not replace them. Our team reviews AI-assisted results, and hiring decisions are not made solely by automated means.</li><li><strong>Your choice:</strong> you can ask for a person to review any AI-assisted assessment of your profile, or ask us not to use your information in this way, by emailing <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a>. This may limit our ability to consider you for roles.</li></ul></div>
+<div class="sec" id="privacy-consent"><h2><span>5.</span>Consent and Lawful Basis</h2><p>We process your personal information based on the consent you give when you submit a form, resume or email, including consent to AI-assisted review as described in this policy, and where needed to comply with the law or for other legitimate purposes permitted under applicable law. You may withdraw your consent at any time by contacting us (see “Your Rights”). Withdrawal does not affect processing already done before the withdrawal.</p></div>
+<div class="sec" id="privacy-sharing"><h2><span>6.</span>Who We Share Information With</h2><p>We do not sell your personal information. We share it only as follows:</p><ul><li><strong>Service providers:</strong> companies that help us run the Website and handle your submissions, such as Formspree (contact form delivery), Google (Google Forms and Drive for resumes, and Google Fonts), AI service providers used for AI-assisted screening, and our cloud and website hosting providers. They process data only to provide their services.</li><li><strong>Employer clients:</strong> with your consent, we may share your profile with a hiring company for a specific opportunity.</li><li><strong>Legal and safety:</strong> where required by law, court order or a government authority, or to protect our rights, users or the public.</li><li><strong>Business changes:</strong> if our business is restructured or transferred, your information may move to the successor, who must continue to protect it.</li></ul></div>
+<div class="sec" id="privacy-thirdparty"><h2><span>7.</span>Third-Party Services and Links</h2><p>The Website loads fonts from Google Fonts and icons from Flaticon, and links to Google Forms and social media platforms (LinkedIn, YouTube, Instagram and Facebook). When you use these, the third party may receive technical data such as your IP address and is governed by its own privacy policy. We are not responsible for their practices.</p></div>
+<div class="sec" id="privacy-cookies"><h2><span>8.</span>Cookies and Local Storage</h2><p>This Website does not set its own cookies and does not use analytics or advertising cookies. Third-party services it connects to (for example Google) may set their own cookies when you use them. You can control cookies through your browser settings.</p></div>
+<div class="sec" id="privacy-retention"><h2><span>9.</span>How Long We Keep Information</h2><p>We keep personal information only as long as needed for the purposes in this policy, including to consider you for future opportunities, or as required by law. If you ask us to delete your information, we will do so unless we must keep it for legal reasons.</p></div>
+<div class="sec" id="privacy-security"><h2><span>10.</span>Data Security</h2><p>We use reasonable technical and organisational measures to protect your information, including cloud-based access controls and secure (HTTPS) connections. No method of transmission or storage is completely secure, so we cannot guarantee absolute security. Please protect your own devices and accounts.</p></div>
+<div class="sec" id="privacy-rights"><h2><span>11.</span>Your Rights</h2><p>Subject to applicable law, you can ask us to:</p><ul><li>Give you a summary of the personal information we hold about you.</li><li>Correct or update inaccurate or incomplete information.</li><li>Erase your information.</li><li>Withdraw your consent to our processing, including AI-assisted review.</li><li>Ask for human review of any AI-assisted assessment of your profile.</li><li>Respond to a grievance about how your data is handled.</li></ul><p>To make a request, email <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a> from the address you used to contact us. We may need to verify your identity, and we aim to respond within 30 days.</p></div>
+<div class="sec" id="privacy-children"><h2><span>12.</span>Children’s Privacy</h2><p>The Website is not intended for anyone under 18, and we do not knowingly collect personal information from children. If you believe a child has given us information, please contact us and we will delete it.</p></div>
+<div class="sec" id="privacy-transfer"><h2><span>13.</span>Data Storage and Transfers</h2><p>Some of our service providers, such as Google and our cloud and AI service providers, may store or process information on servers outside India. Where this happens, we rely on providers that apply appropriate safeguards, and we do so only as permitted by applicable law.</p></div>
+<div class="sec" id="privacy-changes"><h2><span>14.</span>Changes to This Policy</h2><p>We may update this Privacy Policy from time to time. The “Last updated” date at the top shows when it last changed. If a change is material, we will make reasonable efforts to let you know. Please review this page regularly.</p></div>
+<div class="sec" id="privacy-contact"><h2><span>15.</span>Contact and Grievances</h2><p>For questions, requests or complaints about this Privacy Policy or your personal information, please contact:</p><ul><li><strong>Company:</strong> TARA Talent Solutions, Indore, Madhya Pradesh, India</li><li><strong>Email:</strong> <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a></li><li><strong>Response time:</strong> within 24 working hours for queries; grievances are addressed within 30 days.</li></ul></div>
+<div class="end"><p>Questions about this page? We reply within 24 working hours.</p><div class="ba"><a class="btn" href="mailto:contact@taratalentsolutions.com">Email us</a><a class="btn o" href="#terms">Read Terms &amp; Conditions</a><a class="btn o" href="#home">Back to home</a></div></div>
+</article>
+</main>
+</div>
+<footer>
+  <div class="fg">
+    <div><h4>TARA Talent Solutions</h4>A cloud-based, AI-powered recruitment and hiring consultancy serving organizations across India.
+      <div class="so">
+        <a href="https://www.linkedin.com/company/taratalentsolutions" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt=""></a>
+        <a href="https://youtube.com/@taratalentsolutions" target="_blank" rel="noopener" aria-label="YouTube"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt=""></a>
+        <a href="https://www.instagram.com/taratalentsolutions" target="_blank" rel="noopener" aria-label="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt=""></a>
+        <a href="https://www.facebook.com/share/1P383zHh2t/" target="_blank" rel="noopener" aria-label="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt=""></a>
+      </div></div>
+    <div><h4>Quick links</h4><a href="#about">About</a><a href="#services">Services</a><a href="#careers">Careers</a><a href="#contact">Contact</a></div>
+    <div><h4>Services</h4><a href="#services">Recruitment &amp; Hiring</a><a href="#services">Executive Search</a><a href="#services">Campus Hiring</a><a href="#services">HR Consulting</a><a href="#ai">AI-Powered Hiring</a></div>
+    <div class="fl"><h4>Legal</h4><a href="#terms">Terms &amp; Conditions</a><a href="#privacy">Privacy Policy</a></div>
   </div>
+  <div class="fb">© 2026 TARA Talent Solutions · PAN India · <a href="#terms" style="display:inline;text-decoration:underline;text-underline-offset:3px">Terms</a> · <a href="#privacy" style="display:inline;text-decoration:underline;text-underline-offset:3px">Privacy</a></div>
 </footer>
+<button id="up" aria-label="Back to top">↑</button>
 
 <script>
-function toggleMenu(){
-  document.getElementById("navLinks").classList.toggle("open");
-}
-
-/* Scroll reveal */
-const reveals=document.querySelectorAll(".reveal");
-const observer=new IntersectionObserver(entries=>{
-  entries.forEach(entry=>{
-    if(entry.isIntersecting){
-      entry.target.classList.add("show");
-    }
-  });
-},{threshold:.15});
-reveals.forEach(el=>observer.observe(el));
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const nav=$('#nav'),lk=$('#lk'),mb=$('#mb'),bar=$('#bar'),up=$('#up');
+function menu(o){lk.classList.toggle('open',o);mb.classList.toggle('x',o);mb.setAttribute('aria-expanded',o);document.body.classList.toggle('lock',o)}
+mb.onclick=()=>menu(!lk.classList.contains('open'));
+$$('.links a').forEach(a=>a.onclick=()=>menu(false));
+addEventListener('resize',()=>{if(innerWidth>=900)menu(false)});
+up.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const secs=[...$$('section[id]')],ls=[...$$('.links a')];let tk=false;
+function onS(){tk=false;const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  bar.style.width=(y/h*100)+'%';nav.classList.toggle('s',y>20);up.classList.toggle('v',y>700);
+  let cur='';secs.forEach(s=>{if(y+200>=s.offsetTop)cur=s.id});
+  ls.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur&&!a.classList.contains('cta')));wr()}
+addEventListener('scroll',()=>{if(!tk){tk=true;requestAnimationFrame(onS)}},{passive:true});
+const words=['future-ready teams','leadership pipelines','high-growth companies','tomorrow\'s workforce'];let wi=0,ci=0,del=false;const tw=$('#tw');
+(function t(){const w=words[wi];tw.firstChild?tw.firstChild.nodeValue=w.slice(0,ci):tw.prepend(w.slice(0,ci));
+  if(!del&&ci===w.length){del=true;return setTimeout(t,1800)}
+  if(del&&ci===0){del=false;wi=(wi+1)%words.length}
+  ci+=del?-1:1;setTimeout(t,del?35:75)})();
+const m=['Recruitment','Executive Search','Campus Hiring','HR Consulting','Cloud-Based AI Hiring','IT Hiring','Bulk Hiring','Sales Hiring','Leadership Hiring'];
+$('#mqi').innerHTML=[...m,...m,...m,...m].map(x=>'<span>'+x+'</span>').join('');
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.classList.remove('on'));$$('.tp').forEach(x=>x.classList.remove('on'));b.classList.add('on');$$('.tp')[b.dataset.t].classList.add('on')});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.08,rootMargin:'0px 0px -6% 0px'});
+$$('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%3)*80+'ms';io.observe(el)});
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.n,t0=performance.now();
+  (function f(t){const p=Math.min((t-t0)/1800,1);el.textContent=Math.floor(n*(1-Math.pow(1-p,3)))+(p===1?'+':'');if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.6});
+$$('[data-n]').forEach(e=>co.observe(e));
+$('#cf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target;
+  try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+    if(r.ok){f.reset();$('#ok').style.display='block'}else f.submit()}catch(_){f.submit()}});
+const sp=$('#st');sp.innerHTML=sp.textContent.split(' ').map(w=>'<span>'+w+' </span>').join('');const sw=[...sp.children];
+function wr(){const r=sp.getBoundingClientRect(),p=Math.min(Math.max((innerHeight*.85-r.top)/(r.height+innerHeight*.35),0),1);sw.forEach((w,i)=>w.classList.toggle('on',i/sw.length<p))}
+onS();
+const stg=['Sourced','Screened','Interview','Offer'],rows=[...$$('.pj')],lv=[0,1,2];
+function pj(){rows.forEach((r,i)=>{r.querySelector('em').textContent=stg[lv[i]];r.querySelector('i').style.width=(lv[i]+1)*25+'%'})}pj();
+let k=0;setInterval(()=>{const i=k++%3;lv[i]=(lv[i]+1)%4;pj()},1500);
+/* globe */
+const g=$('#gl'),x=g.getContext('2d'),mob=innerWidth<768;let S=0,R=0,rot=0,vis=true;const N=mob?560:950,pts=[],arcs=[];
+for(let i=0;i<N;i++){const y=1-2*(i+.5)/N,r=Math.sqrt(1-y*y),t=i*2.39996;pts.push([Math.cos(t)*r,y,Math.sin(t)*r])}
+for(let i=0;i<(mob?9:14);i++)arcs.push([pts[Math.floor(Math.random()*N)],pts[Math.floor(Math.random()*N)],Math.random()]);
+function gs(){const d=Math.min(devicePixelRatio||1,2);S=g.offsetWidth;R=S*.38;g.width=g.height=S*d;x.setTransform(d,0,0,d,0,0)}
+gs();addEventListener('resize',gs);
+new IntersectionObserver(e=>vis=e[0].isIntersecting).observe(g);
+const ct=Math.cos(.38),st=Math.sin(.38);
+function pr(p,s){const c=Math.cos(rot),n=Math.sin(rot),X=p[0]*c+p[2]*n,Z=-p[0]*n+p[2]*c;return[S/2+X*R*s,S*.45-(p[1]*ct-Z*st)*R*s,p[1]*st+Z*ct]}
+function lp(a,b,f){let v=[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])*f];const l=Math.hypot(...v)||1;return v.map(z=>z/l)}
+(function d(t){requestAnimationFrame(d);if(!vis)return;x.clearRect(0,0,S,S);rot=t*.00011;
+  const gr=x.createRadialGradient(S/2,S*.45,R*.2,S/2,S*.45,R*1.4);gr.addColorStop(0,'rgba(124,92,255,.2)');gr.addColorStop(1,'transparent');x.fillStyle=gr;x.fillRect(0,0,S,S);
+  for(const p of pts){const q=pr(p,1);if(q[2]<-.15)continue;x.fillStyle='rgba(120,175,255,'+(.12+.8*(q[2]+1)/2)+')';x.fillRect(q[0],q[1],1.7,1.7)}
+  arcs.forEach(([a,b,o])=>{x.beginPath();let on=false;
+    for(let j=0;j<=26;j++){const f=j/26,q=pr(lp(a,b,f),1+.28*Math.sin(Math.PI*f));if(q[2]<-.1){on=false;continue}on?x.lineTo(q[0],q[1]):x.moveTo(q[0],q[1]);on=true}
+    x.strokeStyle='rgba(45,226,197,.4)';x.lineWidth=1;x.stroke();
+    const f=(t*.00035+o)%1,q=pr(lp(a,b,f),1+.28*Math.sin(Math.PI*f));
+    if(q[2]>-.1){x.fillStyle='#2de2c5';x.beginPath();x.arc(q[0],q[1],2.6,0,7);x.fill()}
+    [a,b].forEach(e=>{const q=pr(e,1);if(q[2]>0){x.fillStyle='#fff';x.beginPath();x.arc(q[0],q[1],2,0,7);x.fill()}})})
+})(0);
 </script>
-
+<script>
+(function(){
+  var V={home:document.getElementById('v-home'),terms:document.getElementById('v-terms'),privacy:document.getElementById('v-privacy')};
+  var T={home:document.title,terms:'Terms & Conditions | TARA Talent Solutions',privacy:'Privacy Policy | TARA Talent Solutions'};
+  var cur='';
+  function route(){
+    var h=decodeURIComponent(location.hash.slice(1)),v=(h==='terms'||h==='privacy')?h:'home';
+    if(v!==cur){
+      for(var k in V)V[k].classList.toggle('on',k===v);
+      document.title=T[v];cur=v;
+      if(v==='home')dispatchEvent(new Event('resize'));
+      document.querySelectorAll('.lp .toc').forEach(function(t){if(innerWidth>=900)t.setAttribute('open','')});
+    }
+    requestAnimationFrame(function(){
+      if(v==='home'&&h){var el=document.getElementById(h);if(el){el.scrollIntoView();return}}
+      scrollTo(0,0);
+    });
+  }
+  addEventListener('hashchange',route);route();
+  addEventListener('load',function(){var h=location.hash.slice(1);if(cur==='home'&&h&&scrollY<40+0){}if(cur==='home'&&h){var el=document.getElementById(h);if(el&&Math.abs(el.getBoundingClientRect().top)<900)el.scrollIntoView()}});
+  document.querySelectorAll('.toc a[data-go]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var el=document.getElementById(a.dataset.go);if(el)el.scrollIntoView({behavior:'smooth'});
+      var t=a.closest('.toc');if(innerWidth<900)t.removeAttribute('open');
+    });
+  });
+  addEventListener('resize',function(){if(innerWidth>=900)document.querySelectorAll('.lp .toc').forEach(function(t){t.setAttribute('open','')})});
+  function spy(){
+    var v=V[cur];if(!v||cur==='home')return;
+    var links=[].slice.call(v.querySelectorAll('.toc a')),y=scrollY+130,c=0;
+    links.forEach(function(a,i){var s=document.getElementById(a.dataset.go);if(s&&s.getBoundingClientRect().top+scrollY<=y)c=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===c)});
+  }
+  addEventListener('scroll',spy,{passive:true});
+})();
+</script>
 </body>
 </html>
