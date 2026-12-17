@@ -178,10 +178,64 @@ nav{padding:0 max(6%,calc((100vw - 1120px)/2))}
 .st{flex-direction:column;align-items:center;gap:18px}
 .pth .card{padding:56px 46px;min-height:340px}
 .ct{grid-template-columns:1fr 1.2fr;gap:44px}form{padding:36px}
-.fg{grid-template-columns:2fr 1fr 1fr;gap:44px}
+.fg{grid-template-columns:2fr 1fr 1fr 1fr;gap:44px}
 .mega{padding:120px 40px}
 }
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* TERMS & DEVICE FIT */
+.cons{font-size:.82rem;color:var(--mut);line-height:1.5;margin:-2px 0 14px}
+.cons a{color:var(--acc);text-decoration:underline;text-underline-offset:2px}
+.fl a{display:block;padding:5px 0}
+@media(max-width:380px){section{padding:64px 16px}.tm details{padding:0 14px}.tm summary{font-size:.98rem;gap:10px}.btn{padding:12px 20px}.logo b{font-size:.9rem}}
+@media(min-width:640px) and (max-width:899px){.fg{grid-template-columns:1fr 1fr}.fg>div:first-child{grid-column:1/-1}section{padding:100px 6%}}
+@media(max-height:520px) and (orientation:landscape){#home{padding-top:84px}.links{overflow-y:auto;padding-top:76px}.links a{font-size:1.3rem;padding:9px 0}}
+@media(min-width:1500px){.wrap,.tm{max-width:1240px}.tm{max-width:920px}.fb{max-width:1240px}}
+nav{padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+@media print{nav,#bar,#up,#gl,.stage{display:none!important}body{background:#fff;color:#000}}
+
+/* ===== PAGES (single-file router) ===== */
+.view{display:none}.view.on{display:block}
+.lp header.lph{padding:112px 22px 40px;text-align:center;position:relative;overflow:hidden}
+.lp header.lph:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 80% 60% at 50% 0,rgba(124,92,255,.22),transparent 70%)}
+.lp .lph>*{position:relative}
+.lp .badge{margin-bottom:20px}
+.lp .lph h1{font-size:clamp(2.3rem,9vw,4.4rem);margin-bottom:14px;line-height:1.05}
+.lp .lph p.sub{color:var(--mut);max-width:640px;margin:0 auto 20px;font-size:clamp(1rem,3.4vw,1.2rem);line-height:1.5}
+.lp .meta{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;color:var(--mut);font-size:.88rem}
+.lp .meta span{padding:6px 14px;border:1px solid var(--line);border-radius:30px;background:var(--card)}
+.lp .doc{max-width:1120px;margin:0 auto;padding:10px 22px 80px;display:grid;gap:26px}
+.lp .toc{border:1px solid var(--line);border-radius:18px;background:var(--card);padding:0 18px}
+.lp .toc summary{cursor:pointer;list-style:none;font-weight:600;padding:16px 0;min-height:52px;display:flex;justify-content:space-between;align-items:center}
+.lp .toc summary::-webkit-details-marker{display:none}
+.lp .toc summary:after{content:"+";color:var(--acc);font-size:1.5rem;font-weight:400}
+.lp .toc[open] summary:after{content:"–"}
+.lp .toc ol{list-style:none;padding:0 0 14px;counter-reset:t}
+.lp .toc li a{display:flex;gap:10px;padding:8px 0 8px 10px;color:var(--mut);font-size:.93rem;line-height:1.35;border-left:2px solid transparent;cursor:pointer}
+.lp .toc li a:before{counter-increment:t;content:counter(t) ".";color:var(--acc);min-width:1.6em}
+.lp .toc li a.on{color:#fff;border-left-color:var(--cy)}
+.lp .sec{padding:0 0 34px;margin-bottom:34px;border-bottom:1px solid var(--line);scroll-margin-top:84px}
+.lp .sec:last-of-type{border-bottom:0;margin-bottom:0}
+.lp .art h2{font-size:clamp(1.35rem,4.6vw,1.8rem);margin-bottom:14px;display:flex;gap:12px;align-items:baseline;line-height:1.15}
+.lp .art h2 span{color:var(--acc);font-size:.8em;flex:none}
+.lp .art p,.lp .art li{color:var(--mut);line-height:1.7}
+.lp .art p+p,.lp .art p+ul,.lp .art ul+p{margin-top:12px}
+.lp .art ul{padding-left:22px}.lp .art li{margin-bottom:7px}
+.lp .art strong{color:#fff;font-weight:600}
+.lp .art p a,.lp .art li a{color:var(--acc);text-decoration:underline;text-underline-offset:3px;word-break:break-word}
+.lp .note{margin-top:14px;padding:16px 18px;border-radius:16px;border:1px solid rgba(77,163,255,.35);background:linear-gradient(135deg,rgba(77,163,255,.12),rgba(124,92,255,.14));color:var(--tx)!important}
+.lp .note strong{color:var(--cy)}
+.lp .end{margin-top:36px;padding:28px 22px;border-radius:24px;text-align:center;border:1px solid var(--line);background:linear-gradient(135deg,rgba(77,163,255,.14),rgba(124,92,255,.18))}
+.lp .end p{color:var(--mut)}
+.lp .end .ba{margin-top:18px}
+@media(min-width:900px){
+.lp header.lph{padding:140px 6% 50px}
+.lp .doc{grid-template-columns:260px 1fr;gap:56px;padding:20px 6% 110px}
+.lp .toc{position:sticky;top:80px;align-self:start;padding:0 20px 8px;max-height:calc(100vh - 110px);overflow:auto}
+.lp .toc summary{pointer-events:none;cursor:default}.lp .toc summary:after{display:none}
+}
+@media(max-width:380px){.lp .doc,.lp header.lph{padding-left:16px;padding-right:16px}}
+@media(min-width:1500px){.lp .doc{max-width:1240px}}
 </style>
 </head>
 <body>
@@ -212,6 +266,7 @@ nav{padding:0 max(6%,calc((100vw - 1120px)/2))}
 <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
 <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 3l8 3v6c0 5-3.5 8-8 9-4.5-1-8-4-8-9V6zM9 12l2 2 4-4"/></symbol>
 </defs></svg>
+<div id="v-home" class="view on">
 
 <section id="home" class="c">
   <div class="hero">
@@ -389,6 +444,7 @@ nav{padding:0 max(6%,calc((100vw - 1120px)/2))}
         <textarea name="message" placeholder="Your message" required></textarea>
         <input type="hidden" name="_subject" value="New Contact Inquiry - TARA Talent Solutions">
         <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <p class="cons">By sending this message, you agree to our <a href="#terms">Terms &amp; Conditions</a> and <a href="#privacy">Privacy Policy</a>.</p>
         <button class="btn" type="submit">Send message</button>
         <div id="ok">Thank you! We'll get back to you within 24 working hours.</div>
       </form>
@@ -396,6 +452,57 @@ nav{padding:0 max(6%,calc((100vw - 1120px)/2))}
   </div>
 </section>
 
+</div><!-- /v-home -->
+
+<div id="v-terms" class="view lp">
+<header class="lph"><div class="badge">Legal</div><h1>Terms &amp; <span class="g">Conditions</span></h1><p class="sub">Please read these terms carefully before using our website and services.</p><div class="meta"><span>Last updated: 18 December 2026</span><span>Applies to the TARA Talent Solutions website</span></div></header>
+<main class="doc">
+<details class="toc"><summary>On this page</summary><ol><li><a data-go="terms-acceptance">Acceptance of Terms</a></li><li><a data-go="terms-definitions">Definitions</a></li><li><a data-go="terms-services">About Our Services</a></li><li><a data-go="terms-eligibility">Eligibility</a></li><li><a data-go="terms-submissions">Information You Submit</a></li><li><a data-go="terms-fraud">Recruitment Fraud Awareness</a></li><li><a data-go="terms-ip">Intellectual Property</a></li><li><a data-go="terms-feedback">Your Feedback</a></li><li><a data-go="terms-prohibited">Prohibited Uses</a></li><li><a data-go="terms-links">Links to Other Websites</a></li><li><a data-go="terms-disclaimer">Disclaimer</a></li><li><a data-go="terms-liability">Limitation of Liability</a></li><li><a data-go="terms-termination">Suspension and Termination</a></li><li><a data-go="terms-law">Governing Law and Disputes</a></li><li><a data-go="terms-general">General Provisions</a></li><li><a data-go="terms-changes">Changes to These Terms</a></li><li><a data-go="terms-contact">Contact Us</a></li></ol></details>
+<article class="art">
+<div class="sec" id="terms-acceptance"><h2><span>1.</span>Acceptance of Terms</h2><p>These Terms and Conditions (“Terms”) govern your access to and use of the TARA Talent Solutions website (the “Website” or “Service”). By accessing or using the Service, you agree to be bound by these Terms. If you do not agree with any part of them, please do not use the Service.</p><p>Your use of the Service is also subject to our <a href="#privacy">Privacy Policy</a>, which explains how we collect and use personal information.</p></div>
+<div class="sec" id="terms-definitions"><h2><span>2.</span>Definitions</h2><ul><li><strong>Company, We, Us, Our:</strong> TARA Talent Solutions, Indore, Madhya Pradesh, India.</li><li><strong>You:</strong> the individual, or the company or legal entity on whose behalf an individual, who accesses or uses the Service.</li><li><strong>Service / Website:</strong> this website, its content, forms and features.</li><li><strong>Device:</strong> any computer, mobile phone or tablet used to access the Service.</li><li><strong>Feedback:</strong> any suggestion, idea or comment you send us about the Service.</li></ul></div>
+<div class="sec" id="terms-services"><h2><span>3.</span>About Our Services</h2><p>TARA Talent Solutions is a recruitment and hiring consultancy offering recruitment, executive search, campus hiring and HR consulting. This Website provides information about those services and lets employers and job seekers contact us or share their resume.</p><div class="note"><strong>Please note:</strong> Information on this Website is for general information only. Submitting an enquiry or resume does not create an employment relationship, a guarantee of an interview or placement, or a binding service agreement. Engagements with employer clients are governed by a separate written agreement.</div></div>
+<div class="sec" id="terms-eligibility"><h2><span>4.</span>Eligibility</h2><p>You must be at least 18 years old to use the Service. By using it, you confirm that you meet this requirement and that you have the legal capacity to agree to these Terms. We do not knowingly accept enquiries or applications from anyone under 18.</p></div>
+<div class="sec" id="terms-submissions"><h2><span>5.</span>Information You Submit</h2><p>When you contact us or share your resume, you agree that:</p><ul><li>The information you provide is true, accurate, current and complete, and you have the right to share it.</li><li>You are responsible for the content you submit, including any third-party information included in your resume or message.</li><li>We may contact you using the details you provide to respond to your enquiry or to discuss relevant opportunities.</li><li>Your information will be handled as described in our <a href="#privacy">Privacy Policy</a>.</li></ul></div>
+<div class="sec" id="terms-fraud"><h2><span>6.</span>Recruitment Fraud Awareness</h2><p>Fraudsters sometimes misuse the names of genuine recruiters. Please be cautious of any message that asks you for money, a “registration”, “security deposit” or “processing” fee in the name of TARA Talent Solutions in exchange for a job.</p><p>Official communication from us comes from an email address ending in <strong>@taratalentsolutions.com</strong>. If you receive a suspicious message, please do not make any payment and report it to <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a>.</p></div>
+<div class="sec" id="terms-ip"><h2><span>7.</span>Intellectual Property</h2><p>The Service and its original content, features, design, text, graphics and logos are and will remain the exclusive property of the Company and its licensors. They are protected by copyright, trademark and other laws of India and other countries.</p><p>Our name, logo and trade dress may not be used in connection with any product or service without our prior written consent.</p></div>
+<div class="sec" id="terms-feedback"><h2><span>8.</span>Your Feedback</h2><p>If you send us Feedback, you assign to the Company all rights, title and interest in it. If that assignment is ineffective for any reason, you grant us a non-exclusive, perpetual, irrevocable, royalty-free, worldwide licence to use, reproduce, modify, distribute and otherwise exploit the Feedback without restriction.</p></div>
+<div class="sec" id="terms-prohibited"><h2><span>9.</span>Prohibited Uses</h2><p>You may use the Service only for lawful purposes. You agree not to:</p><ul><li>Break any applicable law or regulation, including the Information Technology Act, 2000.</li><li>Send spam or unsolicited promotional material through the Service or our forms.</li><li>Use bots, scrapers or other automated means to access the Service or collect data without our written permission.</li><li>Reverse engineer, decompile or try to derive the source code of the Service.</li><li>Attempt to gain unauthorised access to, interfere with, overload or disrupt the Service or its servers.</li><li>Introduce viruses, malware or other harmful material.</li><li>Impersonate the Company, its employees, or any other person or organisation.</li><li>Submit false, misleading or fraudulent information, or harass, abuse or threaten any person.</li><li>Copy, resell or sublicense the Service, or use it to build a competing product, without our written permission.</li></ul><p>If you breach this section, we may suspend or terminate your access, remove related content and report the breach to the relevant authorities.</p></div>
+<div class="sec" id="terms-links"><h2><span>10.</span>Links to Other Websites</h2><p>The Service may link to third-party websites and services, including Google Forms and social media platforms (LinkedIn, YouTube, Instagram and Facebook). These are not owned or controlled by the Company. We have no control over, and accept no responsibility for, their content, privacy policies or practices, and we are not liable for any loss or damage arising from your use of them. Please read their terms and privacy policies before using them.</p></div>
+<div class="sec" id="terms-disclaimer"><h2><span>11.</span>Disclaimer</h2><p>The Service is provided on an “as is” and “as available” basis, without warranties of any kind. To the maximum extent permitted by law, we disclaim all express and implied warranties, including merchantability, fitness for a particular purpose and non-infringement.</p><p>We do not warrant that the Service will meet your requirements, be uninterrupted or error-free, or be free of viruses or other harmful components, or that information on it is always accurate, complete or current.</p></div>
+<div class="sec" id="terms-liability"><h2><span>12.</span>Limitation of Liability</h2><p>To the maximum extent permitted by law, the Company and its suppliers will not be liable for any special, incidental, indirect or consequential damages, including loss of profits, loss of data, business interruption or loss of privacy, arising from your use of, or inability to use, the Service.</p><p>Where liability cannot be excluded, our total liability and your exclusive remedy are limited to the amount you actually paid through the Service, or ₹100 if you have not paid anything. Nothing in these Terms limits any right you have under applicable consumer protection law that cannot be excluded.</p></div>
+<div class="sec" id="terms-termination"><h2><span>13.</span>Suspension and Termination</h2><p>We may suspend or terminate your access to the Service at any time, without prior notice or liability, for any reason, including if you breach these Terms. On termination, your right to use the Service ends immediately.</p></div>
+<div class="sec" id="terms-law"><h2><span>14.</span>Governing Law and Disputes</h2><p>These Terms are governed by the laws of India, without regard to conflict-of-law rules. If you have a concern or dispute, you agree to first try to resolve it informally by contacting us.</p><p>If a dispute cannot be resolved informally, the courts at Indore, Madhya Pradesh, India will have exclusive jurisdiction, without removing any right you may have under applicable consumer law.</p></div>
+<div class="sec" id="terms-general"><h2><span>15.</span>General Provisions</h2><ul><li><strong>Severability:</strong> if any provision of these Terms is held unenforceable, it will be interpreted to achieve its purpose to the greatest extent possible and the remaining provisions stay in force.</li><li><strong>Waiver:</strong> failure to exercise a right is not a waiver of that right.</li><li><strong>Entire agreement:</strong> these Terms and our Privacy Policy are the entire agreement between you and the Company regarding the Service.</li><li><strong>Language:</strong> if these Terms are translated, the English text prevails in the event of a dispute.</li></ul></div>
+<div class="sec" id="terms-changes"><h2><span>16.</span>Changes to These Terms</h2><p>We may modify or replace these Terms at any time. If a change is material, we will make reasonable efforts to give at least 30 days’ notice before it takes effect. By continuing to use the Service after changes take effect, you agree to the revised Terms. If you do not agree, please stop using the Service.</p></div>
+<div class="sec" id="terms-contact"><h2><span>17.</span>Contact Us</h2><p>If you have any questions about these Terms, please email us at <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a>. We reply within 24 working hours.</p></div>
+<div class="end"><p>Questions about this page? We reply within 24 working hours.</p><div class="ba"><a class="btn" href="mailto:contact@taratalentsolutions.com">Email us</a><a class="btn o" href="#privacy">Read Privacy Policy</a><a class="btn o" href="#home">Back to home</a></div></div>
+</article>
+</main>
+</div>
+<div id="v-privacy" class="view lp">
+<header class="lph"><div class="badge">Legal</div><h1>Privacy <span class="g">Policy</span></h1><p class="sub">How we collect, use and protect your personal information.</p><div class="meta"><span>Last updated: 18 December 2026</span><span>Applies to the TARA Talent Solutions website</span></div></header>
+<main class="doc">
+<details class="toc"><summary>On this page</summary><ol><li><a data-go="privacy-intro">Introduction</a></li><li><a data-go="privacy-collect">Information We Collect</a></li><li><a data-go="privacy-use">How We Use Your Information</a></li><li><a data-go="privacy-consent">Consent and Lawful Basis</a></li><li><a data-go="privacy-sharing">Who We Share Information With</a></li><li><a data-go="privacy-thirdparty">Third-Party Services and Links</a></li><li><a data-go="privacy-cookies">Cookies and Local Storage</a></li><li><a data-go="privacy-retention">How Long We Keep Information</a></li><li><a data-go="privacy-security">Data Security</a></li><li><a data-go="privacy-rights">Your Rights</a></li><li><a data-go="privacy-children">Children’s Privacy</a></li><li><a data-go="privacy-transfer">Data Storage and Transfers</a></li><li><a data-go="privacy-changes">Changes to This Policy</a></li><li><a data-go="privacy-contact">Contact and Grievances</a></li></ol></details>
+<article class="art">
+<div class="sec" id="privacy-intro"><h2><span>1.</span>Introduction</h2><p>TARA Talent Solutions (“We”, “Us”, “Our”), based in Indore, Madhya Pradesh, India, respects your privacy. This Privacy Policy explains what personal information we collect through this Website, why we collect it, how we use and protect it, and the choices you have. It is written in line with applicable Indian law, including the Information Technology Act, 2000 and the Digital Personal Data Protection Act, 2023.</p><p>By using the Website and submitting your information, you agree to the practices described here. For the rules of using the Website, please read our <a href="#terms">Terms &amp; Conditions</a>.</p></div>
+<div class="sec" id="privacy-collect"><h2><span>2.</span>Information We Collect</h2><p><strong>Information you give us:</strong></p><ul><li><strong>Contact form:</strong> your name, email address, subject and message.</li><li><strong>Resume / job applications:</strong> the details you enter and files you upload through our Google Form, which may include your contact details, work history, education, skills and resume.</li><li><strong>Emails:</strong> any information you send us at our contact or careers email addresses.</li></ul><p><strong>Information collected automatically:</strong> like most websites, the servers that deliver this Website may log technical data such as your IP address, browser type, device type and the pages requested. We do not run advertising or analytics trackers on this Website.</p><p>We do not intentionally collect sensitive personal data such as financial account details, government ID numbers or health information through this Website. Please do not include them in your messages or resume.</p></div>
+<div class="sec" id="privacy-use"><h2><span>3.</span>How We Use Your Information</h2><ul><li>To respond to your enquiries and provide information about our services.</li><li>To assess your profile and contact you about suitable job opportunities.</li><li>To share your profile with prospective employer clients, with your consent, when a role may suit you.</li><li>To provide recruitment, executive search and consulting services to our clients.</li><li>To maintain, secure and improve the Website and prevent misuse or fraud.</li><li>To comply with legal obligations and respond to lawful requests.</li></ul></div>
+<div class="sec" id="privacy-consent"><h2><span>4.</span>Consent and Lawful Basis</h2><p>We process your personal information based on the consent you give when you submit a form or email us, and where needed to comply with the law or for other legitimate purposes permitted under applicable law. You may withdraw your consent at any time by contacting us (see “Your Rights”). Withdrawal does not affect processing already done before the withdrawal.</p></div>
+<div class="sec" id="privacy-sharing"><h2><span>5.</span>Who We Share Information With</h2><p>We do not sell your personal information. We share it only as follows:</p><ul><li><strong>Service providers:</strong> companies that help us run the Website and handle your submissions, such as Formspree (contact form delivery), Google (Google Forms and Drive for resumes, and Google Fonts) and our website hosting provider. They process data only to provide their services.</li><li><strong>Employer clients:</strong> with your consent, we may share your profile with a hiring company for a specific opportunity.</li><li><strong>Legal and safety:</strong> where required by law, court order or a government authority, or to protect our rights, users or the public.</li><li><strong>Business changes:</strong> if our business is restructured or transferred, your information may move to the successor, who must continue to protect it.</li></ul></div>
+<div class="sec" id="privacy-thirdparty"><h2><span>6.</span>Third-Party Services and Links</h2><p>The Website loads fonts from Google Fonts and icons from Flaticon, and links to Google Forms and social media platforms (LinkedIn, YouTube, Instagram and Facebook). When you use these, the third party may receive technical data such as your IP address and is governed by its own privacy policy. We are not responsible for their practices.</p></div>
+<div class="sec" id="privacy-cookies"><h2><span>7.</span>Cookies and Local Storage</h2><p>This Website does not set its own cookies and does not use analytics or advertising cookies. Third-party services it connects to (for example Google) may set their own cookies when you use them. You can control cookies through your browser settings.</p></div>
+<div class="sec" id="privacy-retention"><h2><span>8.</span>How Long We Keep Information</h2><p>We keep personal information only as long as needed for the purposes in this policy, including to consider you for future opportunities, or as required by law. If you ask us to delete your information, we will do so unless we must keep it for legal reasons.</p></div>
+<div class="sec" id="privacy-security"><h2><span>9.</span>Data Security</h2><p>We use reasonable technical and organisational measures to protect your information, including access controls and the use of secure (HTTPS) connections. No method of transmission or storage is completely secure, so we cannot guarantee absolute security. Please protect your own devices and accounts.</p></div>
+<div class="sec" id="privacy-rights"><h2><span>10.</span>Your Rights</h2><p>Subject to applicable law, you can ask us to:</p><ul><li>Give you a summary of the personal information we hold about you.</li><li>Correct or update inaccurate or incomplete information.</li><li>Erase your information.</li><li>Withdraw your consent to our processing.</li><li>Respond to a grievance about how your data is handled.</li></ul><p>To make a request, email <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a> from the address you used to contact us. We may need to verify your identity, and we aim to respond within 30 days.</p></div>
+<div class="sec" id="privacy-children"><h2><span>11.</span>Children’s Privacy</h2><p>The Website is not intended for anyone under 18, and we do not knowingly collect personal information from children. If you believe a child has given us information, please contact us and we will delete it.</p></div>
+<div class="sec" id="privacy-transfer"><h2><span>12.</span>Data Storage and Transfers</h2><p>Some of our service providers, such as Google, may store or process information on servers outside India. Where this happens, we rely on providers that apply appropriate safeguards, and we do so only as permitted by applicable law.</p></div>
+<div class="sec" id="privacy-changes"><h2><span>13.</span>Changes to This Policy</h2><p>We may update this Privacy Policy from time to time. The “Last updated” date at the top shows when it last changed. If a change is material, we will make reasonable efforts to let you know. Please review this page regularly.</p></div>
+<div class="sec" id="privacy-contact"><h2><span>14.</span>Contact and Grievances</h2><p>For questions, requests or complaints about this Privacy Policy or your personal information, please contact:</p><ul><li><strong>Company:</strong> TARA Talent Solutions, Indore, Madhya Pradesh, India</li><li><strong>Email:</strong> <a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a></li><li><strong>Response time:</strong> within 24 working hours for queries; grievances are addressed within 30 days.</li></ul></div>
+<div class="end"><p>Questions about this page? We reply within 24 working hours.</p><div class="ba"><a class="btn" href="mailto:contact@taratalentsolutions.com">Email us</a><a class="btn o" href="#terms">Read Terms &amp; Conditions</a><a class="btn o" href="#home">Back to home</a></div></div>
+</article>
+</main>
+</div>
 <footer>
   <div class="fg">
     <div><h4>TARA Talent Solutions</h4>A future-ready recruitment and hiring consultancy serving organizations across India.
@@ -407,8 +514,9 @@ nav{padding:0 max(6%,calc((100vw - 1120px)/2))}
       </div></div>
     <div><h4>Quick links</h4><a href="#about">About</a><a href="#services">Services</a><a href="#careers">Careers</a><a href="#contact">Contact</a></div>
     <div><h4>Services</h4><a href="#services">Recruitment &amp; Hiring</a><a href="#services">Executive Search</a><a href="#services">Campus Hiring</a><a href="#services">HR Consulting</a></div>
+    <div class="fl"><h4>Legal</h4><a href="#terms">Terms &amp; Conditions</a><a href="#privacy">Privacy Policy</a></div>
   </div>
-  <div class="fb">© 2026 TARA Talent Solutions · PAN India</div>
+  <div class="fb">© 2026 TARA Talent Solutions · PAN India · <a href="#terms" style="display:inline;text-decoration:underline;text-underline-offset:3px">Terms</a> · <a href="#privacy" style="display:inline;text-decoration:underline;text-underline-offset:3px">Privacy</a></div>
 </footer>
 <button id="up" aria-label="Back to top">↑</button>
 
@@ -468,6 +576,41 @@ function lp(a,b,f){let v=[a[0]+(b[0]-a[0])*f,a[1]+(b[1]-a[1])*f,a[2]+(b[2]-a[2])
     if(q[2]>-.1){x.fillStyle='#2de2c5';x.beginPath();x.arc(q[0],q[1],2.6,0,7);x.fill()}
     [a,b].forEach(e=>{const q=pr(e,1);if(q[2]>0){x.fillStyle='#fff';x.beginPath();x.arc(q[0],q[1],2,0,7);x.fill()}})})
 })(0);
+</script>
+<script>
+(function(){
+  var V={home:document.getElementById('v-home'),terms:document.getElementById('v-terms'),privacy:document.getElementById('v-privacy')};
+  var T={home:document.title,terms:'Terms & Conditions | TARA Talent Solutions',privacy:'Privacy Policy | TARA Talent Solutions'};
+  var cur='';
+  function route(){
+    var h=decodeURIComponent(location.hash.slice(1)),v=(h==='terms'||h==='privacy')?h:'home';
+    if(v!==cur){
+      for(var k in V)V[k].classList.toggle('on',k===v);
+      document.title=T[v];cur=v;
+      if(v==='home')dispatchEvent(new Event('resize'));
+      document.querySelectorAll('.lp .toc').forEach(function(t){if(innerWidth>=900)t.setAttribute('open','')});
+    }
+    requestAnimationFrame(function(){
+      if(v==='home'&&h){var el=document.getElementById(h);if(el){el.scrollIntoView();return}}
+      scrollTo(0,0);
+    });
+  }
+  addEventListener('hashchange',route);route();
+  document.querySelectorAll('.toc a[data-go]').forEach(function(a){
+    a.addEventListener('click',function(){
+      var el=document.getElementById(a.dataset.go);if(el)el.scrollIntoView({behavior:'smooth'});
+      var t=a.closest('.toc');if(innerWidth<900)t.removeAttribute('open');
+    });
+  });
+  addEventListener('resize',function(){if(innerWidth>=900)document.querySelectorAll('.lp .toc').forEach(function(t){t.setAttribute('open','')})});
+  function spy(){
+    var v=V[cur];if(!v||cur==='home')return;
+    var links=[].slice.call(v.querySelectorAll('.toc a')),y=scrollY+130,c=0;
+    links.forEach(function(a,i){var s=document.getElementById(a.dataset.go);if(s&&s.getBoundingClientRect().top+scrollY<=y)c=i});
+    links.forEach(function(a,i){a.classList.toggle('on',i===c)});
+  }
+  addEventListener('scroll',spy,{passive:true});
+})();
 </script>
 </body>
 </html>
