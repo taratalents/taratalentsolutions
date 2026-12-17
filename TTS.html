@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>TARA Talent Solutions | Recruitment, Executive Search & Hiring in India</title>
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="description" content="TARA Talent Solutions – enterprise recruitment, executive search, campus hiring and HR consulting across PAN India.">
+<meta name="theme-color" content="#050d1a">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#050d1a;--bg2:#0a1830;--card:rgba(255,255,255,.05);--line:rgba(255,255,255,.1);--acc:#4da3ff;--acc2:#7c5cff;--cy:#2de2c5;--tx:#e8eefb;--mut:#98a8c4}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{font-family:Inter,sans-serif;background:var(--bg);color:var(--tx);line-height:1.7;overflow-x:hidden}
+h1,h2,h3,.logo b{font-family:Sora,sans-serif;line-height:1.15}
+a{color:inherit;text-decoration:none}
+section{padding:110px 7%;position:relative}
+.wrap{max-width:1200px;margin:auto}
+h2{font-size:clamp(1.9rem,4vw,3rem);margin-bottom:14px}
+.lead{color:var(--mut);max-width:680px;margin-bottom:48px}
+.g{background:linear-gradient(90deg,var(--acc),var(--cy));-webkit-background-clip:text;background-clip:text;color:transparent}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--acc),var(--acc2),var(--cy));z-index:2000}
+#glow{position:fixed;width:420px;height:420px;border-radius:50%;background:radial-gradient(var(--acc2),transparent 65%);opacity:.14;pointer-events:none;transform:translate(-50%,-50%);z-index:0;left:50%;top:30%}
+/* NAV */
+nav{position:fixed;inset:0 0 auto;z-index:1500;display:flex;justify-content:space-between;align-items:center;padding:12px 7%;transition:.4s}
+nav.s{background:rgba(5,13,26,.78);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+.logo{display:flex;align-items:center;gap:10px}
+.logo img{height:38px}
+.logo i{display:none;width:38px;height:38px;border-radius:10px;background:linear-gradient(135deg,var(--acc),var(--acc2));align-items:center;justify-content:center;font:800 1.1rem Sora}
+.logo b{font-size:1.05rem}
+.links{display:flex;gap:6px;align-items:center}
+.links a{padding:8px 14px;border-radius:30px;font-size:.93rem;color:var(--mut);transition:.3s}
+.links a:hover,.links a.on{color:#fff;background:var(--card)}
+.links .cta{background:linear-gradient(90deg,var(--acc),var(--acc2));color:#fff}
+#mb{display:none;background:none;border:0;color:#fff;font-size:28px;cursor:pointer}
+/* BUTTONS */
+.btn{display:inline-block;padding:14px 32px;border-radius:40px;font-weight:600;border:0;cursor:pointer;font-size:1rem;color:#fff;background:linear-gradient(90deg,var(--acc),var(--acc2));transition:.35s;box-shadow:0 8px 30px rgba(77,163,255,.3)}
+.btn:hover{transform:translateY(-4px);box-shadow:0 14px 40px rgba(124,92,255,.5)}
+.btn.o{background:transparent;border:1.5px solid var(--line);box-shadow:none}
+.btn.o:hover{border-color:var(--acc)}
+/* HERO */
+#home{min-height:100vh;display:flex;align-items:center;overflow:hidden;padding-top:120px}
+#cv{position:absolute;inset:0;width:100%;height:100%}
+#home:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 70% 30%,rgba(124,92,255,.22),transparent 55%),radial-gradient(ellipse at 20% 80%,rgba(45,226,197,.12),transparent 50%)}
+.hero{position:relative;z-index:2;max-width:880px}
+.pill{display:inline-flex;gap:8px;align-items:center;padding:7px 16px;border:1px solid var(--line);border-radius:30px;background:var(--card);font-size:.85rem;color:var(--mut);margin-bottom:26px}
+.pill:before{content:"";width:8px;height:8px;border-radius:50%;background:var(--cy);box-shadow:0 0 12px var(--cy);animation:p 1.8s infinite}
+@keyframes p{50%{opacity:.3}}
+h1{font-size:clamp(2.4rem,6.5vw,5rem);font-weight:800;margin-bottom:22px}
+.hero p{color:var(--mut);font-size:1.15rem;max-width:620px;margin-bottom:34px}
+.hero .btn{margin:0 10px 12px 0}
+#tw{border-right:3px solid var(--acc);padding-right:4px}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:60px;position:relative;z-index:2}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:22px;backdrop-filter:blur(10px)}
+.stat b{font:800 2.2rem Sora;display:block}
+.stat span{color:var(--mut);font-size:.9rem}
+/* MARQUEE */
+.mq{overflow:hidden;border-block:1px solid var(--line);padding:18px 0;background:var(--bg2)}
+.mq div{display:flex;gap:56px;width:max-content;animation:m 32s linear infinite;color:var(--mut);font:600 1.05rem Sora}
+@keyframes m{to{transform:translateX(-50%)}}
+/* CARDS */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:32px 28px;transition:.4s;position:relative;overflow:hidden}
+.card:hover{transform:translateY(-8px);border-color:rgba(77,163,255,.5);background:rgba(77,163,255,.07)}
+.card .ic{width:52px;height:52px;border-radius:14px;background:linear-gradient(135deg,var(--acc),var(--acc2));display:flex;align-items:center;justify-content:center;font-size:1.5rem;margin-bottom:18px}
+.card h3{font-size:1.2rem;margin-bottom:10px}
+.card p,.card li{color:var(--mut);font-size:.95rem}
+.card ul{margin:12px 0 0 18px}
+/* ABOUT */
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center}
+.tabs{display:flex;gap:8px;margin-bottom:18px;flex-wrap:wrap}
+.tabs button{padding:9px 20px;border-radius:30px;border:1px solid var(--line);background:none;color:var(--mut);cursor:pointer;font:500 .95rem Inter;transition:.3s}
+.tabs button.on{background:var(--acc);color:#fff;border-color:var(--acc)}
+.tp{display:none;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:28px;color:var(--mut)}
+.tp.on{display:block;animation:f .5s}
+@keyframes f{from{opacity:0;transform:translateY(10px)}}
+.orb{aspect-ratio:1;max-width:420px;margin:auto;border-radius:50%;position:relative;background:radial-gradient(circle at 35% 30%,var(--acc),var(--acc2) 55%,#150b3a);box-shadow:0 0 90px rgba(124,92,255,.5);animation:fl 7s ease-in-out infinite;display:flex;align-items:center;justify-content:center;text-align:center;padding:30px;font:800 1.5rem Sora}
+.orb:before,.orb:after{content:"";position:absolute;inset:-26px;border:1px dashed rgba(255,255,255,.25);border-radius:50%;animation:sp 22s linear infinite}
+.orb:after{inset:-56px;animation-direction:reverse;animation-duration:34s}
+@keyframes sp{to{transform:rotate(360deg)}}
+@keyframes fl{50%{transform:translateY(-16px)}}
+/* PROCESS */
+.tl{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:18px}
+.tl:before{content:"";position:absolute;top:28px;left:5%;right:5%;height:2px;background:linear-gradient(90deg,var(--acc),var(--cy));opacity:.4}
+.st{text-align:center;position:relative}
+.st i{width:56px;height:56px;border-radius:50%;margin:0 auto 16px;background:var(--bg);border:2px solid var(--acc);display:flex;align-items:center;justify-content:center;font:800 1rem Sora;font-style:normal;box-shadow:0 0 24px rgba(77,163,255,.4)}
+.st h3{font-size:1rem;margin-bottom:6px}
+.st p{color:var(--mut);font-size:.88rem}
+/* FAQ */
+.fq{max-width:820px}
+.fq details{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 24px;margin-bottom:12px;transition:.3s}
+.fq details[open]{border-color:var(--acc)}
+.fq summary{cursor:pointer;font-weight:600;list-style:none;display:flex;justify-content:space-between}
+.fq summary:after{content:"+";color:var(--acc);font-size:1.4rem;line-height:1}
+.fq details[open] summary:after{content:"–"}
+.fq p{color:var(--mut);margin-top:12px}
+/* CAREERS */
+.role{border-left:3px solid var(--acc)}
+.cta-box{margin-top:40px;text-align:center;padding:50px 28px;border-radius:24px;background:linear-gradient(135deg,rgba(77,163,255,.15),rgba(124,92,255,.18));border:1px solid var(--line)}
+.cta-box h3{font-size:1.6rem;margin-bottom:10px}
+.cta-box p{color:var(--mut);margin-bottom:24px}
+/* CONTACT */
+.ct{display:grid;grid-template-columns:1fr 1.2fr;gap:30px}
+.info p{margin-bottom:16px;color:var(--mut)}
+.info b{color:#fff;display:block}
+form{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:34px}
+input,textarea{width:100%;padding:14px 16px;margin-bottom:16px;background:rgba(255,255,255,.04);border:1px solid var(--line);border-radius:12px;color:#fff;font:1rem Inter;outline:none;transition:.3s}
+input:focus,textarea:focus{border-color:var(--acc);box-shadow:0 0 0 3px rgba(77,163,255,.18)}
+textarea{height:130px;resize:vertical}
+form .btn{width:100%}
+#ok{display:none;margin-top:14px;color:var(--cy);text-align:center}
+/* FOOTER */
+footer{background:#030913;border-top:1px solid var(--line);padding:60px 7% 28px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1fr;gap:40px;color:var(--mut);font-size:.95rem}
+footer h4{color:#fff;margin-bottom:14px;font-family:Sora}
+footer a{display:block;margin-bottom:8px;transition:.3s}
+footer a:hover{color:#fff;transform:translateX(4px)}
+.so{display:flex;gap:12px;margin-top:16px}
+.so a{width:40px;height:40px;border-radius:50%;background:var(--card);border:1px solid var(--line);display:flex;align-items:center;justify-content:center;margin:0}
+.so img{width:18px;filter:invert(1)}
+.fb{text-align:center;margin-top:34px;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:.88rem}
+#up{position:fixed;right:20px;bottom:20px;width:46px;height:46px;border-radius:50%;border:0;background:linear-gradient(135deg,var(--acc),var(--acc2));color:#fff;font-size:20px;cursor:pointer;opacity:0;pointer-events:none;transition:.4s;z-index:1400}
+#up.v{opacity:1;pointer-events:auto}
+/* REVEAL */
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s}
+.rv.show{opacity:1;transform:none}
+:focus-visible{outline:2px solid var(--cy);outline-offset:3px}
+/* RESPONSIVE */
+@media(max-width:960px){.stats{grid-template-columns:repeat(2,1fr)}.ab,.ct{grid-template-columns:1fr}.tl{grid-template-columns:1fr;max-width:420px;margin:auto}.tl:before{display:none}.st{display:flex;gap:16px;text-align:left}.st i{margin:0;flex:none}.fg{grid-template-columns:1fr 1fr}}
+@media(max-width:768px){
+section{padding:80px 6%}nav{padding:10px 6%}#mb{display:block}
+.links{position:fixed;top:0;right:-100%;width:78%;max-width:300px;height:100vh;flex-direction:column;align-items:stretch;padding:90px 20px;background:rgba(5,13,26,.97);backdrop-filter:blur(18px);transition:.4s;border-left:1px solid var(--line)}
+.links.open{right:0}.links a{padding:14px 18px;font-size:1.05rem}
+.fg{grid-template-columns:1fr;text-align:center}.so{justify-content:center}
+}
+@media(max-width:480px){.stats{grid-template-columns:1fr 1fr;gap:10px}.stat{padding:16px}.stat b{font-size:1.7rem}.hero .btn{width:100%;text-align:center}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+
+/* ===== V2 PREMIUM ===== */
+h1{font-size:clamp(2.7rem,8vw,6.6rem);letter-spacing:-.035em;line-height:1.02}
+h2{font-size:clamp(2.2rem,5.2vw,4.4rem);letter-spacing:-.03em}
+section{padding:130px 7%}.lead{font-size:1.2rem}
+#home{text-align:center}.hero{margin:auto}.hero p{margin-inline:auto;font-size:1.3rem}
+.blob{position:absolute;border-radius:50%;filter:blur(90px);opacity:.35;animation:bl 16s ease-in-out infinite alternate;z-index:1}
+.b1{width:480px;height:480px;background:var(--acc2);top:-10%;left:-8%}.b2{width:420px;height:420px;background:var(--cy);bottom:-12%;right:-6%;animation-delay:-6s;opacity:.22}
+@keyframes bl{to{transform:translate(80px,60px) scale(1.2)}}
+.scr{position:absolute;bottom:26px;left:50%;width:24px;height:40px;margin-left:-12px;border:2px solid var(--line);border-radius:14px;z-index:2}
+.scr:after{content:"";position:absolute;top:7px;left:50%;width:4px;height:8px;margin-left:-2px;border-radius:2px;background:#fff;animation:sc 1.8s infinite}
+@keyframes sc{to{transform:translateY(14px);opacity:0}}
+.stmt{font:800 clamp(1.8rem,4.6vw,3.8rem)/1.2 Sora;letter-spacing:-.02em;max-width:1100px;margin:auto;text-align:center}
+.stmt span{color:rgba(255,255,255,.14);transition:color .5s}.stmt span.on{color:#fff}
+.bento{display:grid;grid-template-columns:repeat(6,1fr);grid-auto-rows:minmax(220px,auto);gap:18px}
+.bt{grid-column:span 2;display:flex;flex-direction:column;justify-content:flex-end;min-height:230px}
+.bt.w{grid-column:span 3}.bt.x{grid-column:span 4;background:radial-gradient(circle at 85% 20%,rgba(124,92,255,.35),transparent 55%),var(--card)}
+.bt .big{font:800 clamp(3rem,6vw,5.5rem)/1 Sora;margin:6px 0;background:linear-gradient(90deg,#fff,var(--acc));-webkit-background-clip:text;background-clip:text;color:transparent}
+.bt .ic{margin-bottom:auto}
+.pth{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.pth .card{padding:52px 40px;min-height:340px;display:flex;flex-direction:column;align-items:flex-start}
+.pth h3{font-size:clamp(1.6rem,3vw,2.4rem);margin-bottom:14px}.pth p{font-size:1.05rem;margin-bottom:26px}.pth .btn{margin-top:auto}
+.mega{text-align:center;overflow:hidden}
+.mega:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 50% 100%,rgba(124,92,255,.35),transparent 60%)}
+.mega .wrap{position:relative}.mega h2{font-size:clamp(2.6rem,7.5vw,6.5rem);margin-bottom:28px}
+.card{transform-style:preserve-3d;will-change:transform}
+@media(max-width:960px){.bento{grid-template-columns:1fr 1fr}.bt,.bt.w,.bt.x{grid-column:span 2}.pth{grid-template-columns:1fr}}
+@media(max-width:560px){section{padding:90px 6%}.bento{grid-template-columns:1fr}.bt,.bt.w,.bt.x{grid-column:span 1}.pth .card{padding:36px 26px}}
+
+/* ===== LOGO ANIMATION ===== */
+.lg{position:relative;width:46px;height:46px;border-radius:13px;display:flex;align-items:center;justify-content:center;flex:none;overflow:hidden;animation:gp 3.5s ease-in-out infinite;transition:transform .5s}
+.lg:before{content:"";position:absolute;inset:-70%;background:conic-gradient(transparent 0,var(--acc),var(--acc2),var(--cy),transparent 62%);animation:sp 3.2s linear infinite}
+.lg:after{content:"";position:absolute;inset:2px;border-radius:11px;background:#07142a}
+.lg img,.lg i{position:relative;z-index:2;width:100%;height:100%;object-fit:contain;padding:6px;border-radius:0;background:none;font:800 1.2rem Sora;font-style:normal;align-items:center;justify-content:center}
+.logo:hover .lg{transform:rotate(-8deg) scale(1.1)}
+.logo b{background:linear-gradient(100deg,#fff 40%,var(--acc) 50%,#fff 60%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:-250% 0}}
+@keyframes gp{50%{box-shadow:0 0 26px rgba(77,163,255,.55)}}
+/* intro */
+#pre{position:fixed;inset:0;z-index:3000;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:26px;transition:transform .9s cubic-bezier(.77,0,.18,1);animation:ah .1s 4.5s forwards}
+#pre.out{transform:translateY(-100%)}
+@keyframes ah{to{visibility:hidden}}
+.pl{position:relative;width:130px;height:130px;display:flex;align-items:center;justify-content:center;animation:pi .9s cubic-bezier(.2,.8,.2,1) both}
+.pl svg{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.pl .arc{stroke-dasharray:340;animation:dr 1.6s .2s cubic-bezier(.6,0,.2,1) both}
+.pl img,.pl i{width:72px;height:72px;object-fit:contain;animation:pz 1.2s .3s both;align-items:center;justify-content:center;border-radius:18px;background:linear-gradient(135deg,var(--acc),var(--acc2));font:800 2rem Sora;font-style:normal}
+.pl img{background:none}
+.pt{font:600 1rem Sora;letter-spacing:.35em;color:var(--mut);animation:tr 1.4s .5s both;text-transform:uppercase}
+@keyframes pi{from{opacity:0;transform:scale(.6)}}
+@keyframes dr{from{stroke-dashoffset:340}to{stroke-dashoffset:0}}
+@keyframes pz{from{opacity:0;transform:scale(.4) rotate(-20deg)}}
+@keyframes tr{from{opacity:0;letter-spacing:.8em}}
+</style>
+</head>
+<body>
+<div id="pre"><div class="pl"><svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="54" fill="none" stroke="rgba(255,255,255,.1)" stroke-width="3"/><circle class="arc" cx="60" cy="60" r="54" fill="none" stroke="url(#gd)" stroke-width="3" stroke-linecap="round"/><defs><linearGradient id="gd"><stop offset="0" stop-color="#4da3ff"/><stop offset="1" stop-color="#2de2c5"/></linearGradient></defs></svg><img src="assets/images/logo.png" alt="" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><i>T</i></div><div class="pt">TARA Talent Solutions</div></div>
+<div id="bar"></div><div id="glow"></div>
+
+<nav id="nav">
+  <a href="#home" class="logo"><span class="lg"><img src="assets/images/logo.png" alt="TARA logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><i>T</i></span><b>TARA Talent Solutions</b></a>
+  <button id="mb" aria-label="Open menu">☰</button>
+  <div class="links" id="lk">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#services">Services</a><a href="#process">Process</a><a href="#careers">Careers</a><a href="#contact" class="cta">Contact</a>
+  </div>
+</nav>
+
+<section id="home">
+  <canvas id="cv"></canvas><div class="blob b1"></div><div class="blob b2"></div><div class="scr"></div>
+  <div class="wrap hero">
+    <div class="pill">Hiring across 28+ cities in India</div>
+    <h1>Hire the talent that builds <span class="g" id="tw"></span></h1>
+    <p>TARA Talent Solutions is a recruitment and hiring consultancy that helps organizations across India find, assess and onboard the right people, from first hires to leadership teams.</p>
+    <a href="#contact" class="btn">Talk to our team</a><a href="#services" class="btn o">Explore services</a>
+    <div class="stats">
+      <div class="stat"><b data-n="10" data-s="+">0</b><span>Years of experience</span></div>
+      <div class="stat"><b data-n="250" data-s="+">0</b><span>Organizations served</span></div>
+      <div class="stat"><b data-n="5000" data-s="+">0</b><span>Successful placements</span></div>
+      <div class="stat"><b data-n="28" data-s="+">0</b><span>Cities covered</span></div>
+    </div>
+  </div>
+</section>
+
+<div class="mq"><div id="mqi"></div></div>
+
+<section id="stmt"><p class="stmt" id="st">We believe great companies are built by great people. Our job is to find them, with integrity, transparency and accountability, across every city in India.</p></section>
+
+<section id="about">
+  <div class="wrap ab">
+    <div class="rv">
+      <h2>A recruitment partner built for the <span class="g">future of work</span></h2>
+      <p class="lead" style="margin-bottom:24px">We help organizations build high-performance teams and help professionals grow long-term careers, with ethical, transparent and scalable hiring.</p>
+      <div class="tabs"><button class="on" data-t="0">Mission</button><button data-t="1">Vision</button><button data-t="2">Values</button></div>
+      <div class="tp on">Deliver intelligent, ethical and scalable hiring solutions that match the right people to the right roles.</div>
+      <div class="tp">Become one of India's most trusted future-focused talent partners.</div>
+      <div class="tp">Integrity, transparency, accountability and long-term partnerships.</div>
+    </div>
+    <div class="rv"><div class="orb">Talent.<br>Technology.<br>Trust.</div></div>
+  </div>
+</section>
+
+<section id="why" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="rv">Built to earn <span class="g">your trust</span></h2>
+    <p class="lead rv">Scale, discipline and long-term partnership behind every mandate.</p>
+    <div class="bento">
+      <div class="card bt x rv"><div class="ic">🌏</div><h3>PAN India reach</h3><div class="big"><span data-c="28">0</span>+</div><p>Cities covered, from metros to emerging hubs, with deep local hiring presence.</p></div>
+      <div class="card bt rv"><div class="ic">✅</div><h3>Placements</h3><div class="big"><span data-c="5000">0</span>+</div><p>People placed across industries.</p></div>
+      <div class="card bt rv"><div class="ic">🏢</div><h3>Organizations</h3><div class="big"><span data-c="250">0</span>+</div><p>Teams that trust us to hire.</p></div>
+      <div class="card bt rv"><div class="ic">⏳</div><h3>Experience</h3><div class="big"><span data-c="10">0</span>+</div><p>Years of recruitment expertise.</p></div>
+      <div class="card bt w rv"><div class="ic">🛡️</div><h3>Ethical, compliant, transparent</h3><p>Structured recruitment frameworks built for scale, with clear communication at every step.</p></div>
+      <div class="card bt w rv"><div class="ic">🔒</div><h3>Confidential leadership search</h3><p>Senior mandates handled discreetly and aligned with your strategy and culture.</p></div>
+      <div class="card bt w rv"><div class="ic">🎯</div><h3>Industry expertise</h3><p>IT, Non-IT, corporate, sales and leadership hiring under one roof.</p></div>
+      <div class="card bt w rv"><div class="ic">🚀</div><h3>Future-focused</h3><p>Talent strategies aligned with your long-term business growth.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div class="wrap">
+    <h2 class="rv">Our <span class="g">services</span></h2>
+    <p class="lead rv">End-to-end recruitment and talent solutions designed for scale, precision and long-term success.</p>
+    <div class="grid">
+      <div class="card rv"><div class="ic">👥</div><h3>Recruitment &amp; Hiring</h3><p>Permanent, contract and bulk hiring across IT, Non-IT, corporate, sales and operations roles.</p><ul><li>Permanent staffing</li><li>Contract and bulk hiring</li></ul></div>
+      <div class="card rv"><div class="ic">👑</div><h3>Executive Search</h3><p>Confidential leadership hiring aligned with your strategy and culture.</p><ul><li>CXO and senior leadership</li><li>Confidential mandates</li></ul></div>
+      <div class="card rv"><div class="ic">🎓</div><h3>Campus &amp; Early Careers</h3><p>Structured fresher and campus hiring programs that build future-ready talent pipelines.</p><ul><li>Campus drives</li><li>Fresher programs</li></ul></div>
+      <div class="card rv"><div class="ic">📊</div><h3>HR &amp; Talent Consulting</h3><p>Advisory support for workforce planning, hiring strategy and process optimization.</p><ul><li>Workforce planning</li><li>Hiring process design</li></ul></div>
+    </div>
+  </div>
+</section>
+
+<section id="process" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="rv">Our hiring <span class="g">process</span></h2>
+    <p class="lead rv">A structured, transparent and results-driven approach to talent acquisition.</p>
+    <div class="tl">
+      <div class="st rv"><i>1</i><div><h3>Requirement understanding</h3><p>We learn your roles, culture and goals.</p></div></div>
+      <div class="st rv"><i>2</i><div><h3>Talent mapping &amp; sourcing</h3><p>We map the market and reach the right pool.</p></div></div>
+      <div class="st rv"><i>3</i><div><h3>Screening &amp; shortlisting</h3><p>Only qualified, relevant profiles reach you.</p></div></div>
+      <div class="st rv"><i>4</i><div><h3>Interview coordination</h3><p>Smooth scheduling and feedback loops.</p></div></div>
+      <div class="st rv"><i>5</i><div><h3>Offer &amp; onboarding</h3><p>Support until the candidate joins.</p></div></div>
+    </div>
+  </div>
+</section>
+
+<section id="industries">
+  <div class="wrap">
+    <h2 class="rv">Industries we <span class="g">hire for</span></h2>
+    <p class="lead rv">Specialist recruiters for the sectors that move India's economy.</p>
+    <div class="grid">
+      <div class="card rv"><div class="ic">💻</div><h3>IT &amp; Technology</h3><p>Developers, data, cloud, QA and product teams.</p></div>
+      <div class="card rv"><div class="ic">🏦</div><h3>BFSI &amp; Corporate</h3><p>Finance, HR, admin and back-office functions.</p></div>
+      <div class="card rv"><div class="ic">📈</div><h3>Sales &amp; Marketing</h3><p>Field sales, inside sales and growth roles.</p></div>
+      <div class="card rv"><div class="ic">🏭</div><h3>Operations &amp; Manufacturing</h3><p>Supply chain, plant and process roles.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="paths">
+  <div class="wrap">
+    <h2 class="rv" style="text-align:center">Whoever you are, <span class="g">we start here</span></h2>
+    <p class="lead rv" style="text-align:center;margin-inline:auto">Two journeys, one commitment: the right match.</p>
+    <div class="pth">
+      <div class="card rv"><div class="ic">🏢</div><h3>For employers</h3><p>Tell us the role, the team and the timeline. We map the market, screen candidates and coordinate interviews until the offer is accepted.</p><a href="#contact" class="btn">Start hiring</a></div>
+      <div class="card rv"><div class="ic">🧑‍💼</div><h3>For job seekers</h3><p>Share your resume once. We reach out when a role fits your skills and goals, across IT, corporate, sales and operations.</p><a href="#careers" class="btn o">See opportunities</a></div>
+    </div>
+  </div>
+</section>
+
+<section id="careers" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="rv">Careers at <span class="g">TARA</span></h2>
+    <p class="lead rv">Build your career with a future-focused recruitment organization that values growth, learning and performance.</p>
+    <div class="grid" style="margin-bottom:22px">
+      <div class="card rv"><h3>Growth-oriented culture</h3><p>Clear learning paths, mentorship and exposure to diverse industries.</p></div>
+      <div class="card rv"><h3>Performance-driven rewards</h3><p>Transparent incentives, recognition and faster progression.</p></div>
+      <div class="card rv"><h3>Future-ready skills</h3><p>Work with modern recruitment tools and evolving talent strategies.</p></div>
+    </div>
+    <h3 class="rv" style="margin:36px 0 18px">Current opportunities</h3>
+    <div class="grid">
+      <div class="card role rv"><h3>Recruitment Executive</h3><p>Source, screen and coordinate candidates across multiple roles.</p></div>
+      <div class="card role rv"><h3>Talent Acquisition Specialist</h3><p>Manage end-to-end hiring for assigned clients.</p></div>
+      <div class="card role rv"><h3>HR / Operations Intern</h3><p>Support recruitment operations and hiring coordination.</p></div>
+    </div>
+    <div class="cta-box rv">
+      <h3>Didn't find a suitable role?</h3>
+      <p>Share your resume and our team will reach out when an opportunity matches your profile.</p>
+      <a class="btn" target="_blank" rel="noopener" href="https://docs.google.com/forms/d/e/1FAIpQLSf8cRstfkl1I22shUwggO5lzrdnzYorSQbB6yZrXEgNksZ4Uw/viewform">Upload resume</a>
+      <a class="btn o" href="#contact" style="margin-left:8px">Contact HR team</a>
+    </div>
+  </div>
+</section>
+
+<section id="faq">
+  <div class="wrap">
+    <h2 class="rv">Frequently asked <span class="g">questions</span></h2>
+    <p class="lead rv">Quick answers for employers and job seekers.</p>
+    <div class="fq rv">
+      <details><summary>Which cities do you hire in?</summary><p>We operate PAN India, covering metro cities and emerging hubs across 28+ cities.</p></details>
+      <details><summary>Do you handle bulk and contract hiring?</summary><p>Yes. We support permanent, contract and bulk hiring across IT, Non-IT, sales and operations roles.</p></details>
+      <details><summary>Is executive search confidential?</summary><p>Yes. Leadership mandates are handled confidentially and aligned with your strategy and culture.</p></details>
+      <details><summary>How quickly will you respond to my enquiry?</summary><p>We reply within 24 working hours.</p></details>
+      <details><summary>How can I apply for a job through TARA?</summary><p>Use the Upload resume button in the Careers section and we will contact you when a role matches your profile.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="mega"><div class="wrap"><h2 class="rv">Ready to build your <span class="g">dream team?</span></h2><a href="#contact" class="btn rv">Talk to our team</a></div></section>
+
+<section id="contact" style="background:var(--bg2)">
+  <div class="wrap">
+    <h2 class="rv">Let's solve your <span class="g">hiring challenges</span></h2>
+    <p class="lead rv">Reach out for recruitment support, partnerships or career opportunities.</p>
+    <div class="ct">
+      <div class="info rv">
+        <p><b>Email</b><a href="mailto:contact@taratalentsolutions.com">contact@taratalentsolutions.com</a></p>
+        <p><b>Careers</b><a href="mailto:careers@taratalentsolutions.com">careers@taratalentsolutions.com</a></p>
+        <p><b>Operations</b>PAN India (Remote)</p>
+        <p><b>Response time</b>Within 24 working hours</p>
+      </div>
+      <form class="rv" id="cf" action="https://formspree.io/f/mzdznkgl" method="POST">
+        <input type="text" name="name" placeholder="Your full name" required>
+        <input type="email" name="email" placeholder="Your email address" required>
+        <input type="text" name="subject" placeholder="Subject">
+        <textarea name="message" placeholder="Your message" required></textarea>
+        <input type="hidden" name="_subject" value="New Contact Inquiry - TARA Talent Solutions">
+        <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
+        <button class="btn" type="submit">Send message</button>
+        <div id="ok">Thank you! We'll get back to you within 24 working hours.</div>
+      </form>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="fg">
+    <div><span class="lg" style="margin-bottom:16px"><img src="assets/images/logo.png" alt="TARA logo" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'"><i>T</i></span><h4>TARA Talent Solutions</h4>A future-ready recruitment and hiring consultancy serving organizations across India.
+      <div class="so">
+        <a href="https://www.linkedin.com/company/taratalentsolutions" target="_blank" rel="noopener" aria-label="LinkedIn"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt=""></a>
+        <a href="https://youtube.com/@taratalentsolutions" target="_blank" rel="noopener" aria-label="YouTube"><img src="https://cdn-icons-png.flaticon.com/512/1384/1384060.png" alt=""></a>
+        <a href="https://www.instagram.com/taratalentsolutions" target="_blank" rel="noopener" aria-label="Instagram"><img src="https://cdn-icons-png.flaticon.com/512/2111/2111463.png" alt=""></a>
+        <a href="https://www.facebook.com/share/1P383zHh2t/" target="_blank" rel="noopener" aria-label="Facebook"><img src="https://cdn-icons-png.flaticon.com/512/733/733547.png" alt=""></a>
+      </div></div>
+    <div><h4>Quick links</h4><a href="#about">About</a><a href="#services">Services</a><a href="#careers">Careers</a><a href="#contact">Contact</a></div>
+    <div><h4>Services</h4><a href="#services">Recruitment &amp; Hiring</a><a href="#services">Executive Search</a><a href="#services">Campus Hiring</a><a href="#services">HR Consulting</a></div>
+  </div>
+  <div class="fb">© 2026 TARA Talent Solutions · PAN India</div>
+</footer>
+<button id="up" aria-label="Back to top">↑</button>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>document.querySelectorAll(s);
+const nav=$('#nav'),lk=$('#lk'),bar=$('#bar'),up=$('#up'),glow=$('#glow');
+$('#mb').onclick=()=>lk.classList.toggle('open');
+$$('.links a').forEach(a=>a.onclick=()=>lk.classList.remove('open'));
+up.onclick=()=>scrollTo({top:0,behavior:'smooth'});
+const secs=[...$$('section[id]')],ls=[...$$('.links a')];
+addEventListener('scroll',()=>{
+  const y=scrollY,h=document.documentElement.scrollHeight-innerHeight;
+  bar.style.width=(y/h*100)+'%';nav.classList.toggle('s',y>40);up.classList.toggle('v',y>600);
+  let cur='home';secs.forEach(s=>{if(y+160>=s.offsetTop)cur=s.id});
+  ls.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur&&!a.classList.contains('cta')));
+},{passive:true});
+addEventListener('pointermove',e=>{glow.style.left=e.clientX+'px';glow.style.top=e.clientY+'px'},{passive:true});
+/* typing */
+const words=['future-ready teams','leadership pipelines','high-growth companies','tomorrow\'s workforce'];let wi=0,ci=0,del=false;const tw=$('#tw');
+(function t(){const w=words[wi];tw.textContent=w.slice(0,ci);
+  if(!del&&ci===w.length){del=true;return setTimeout(t,1800)}
+  if(del&&ci===0){del=false;wi=(wi+1)%words.length}
+  ci+=del?-1:1;setTimeout(t,del?35:75)})();
+/* marquee */
+const m=['Recruitment','Executive Search','Campus Hiring','HR Consulting','IT Hiring','Bulk Hiring','Sales Hiring','Leadership Hiring'];
+$('#mqi').innerHTML=[...m,...m,...m,...m].map(x=>'<span>◆ '+x+'</span>').join('');
+/* tabs */
+$$('.tabs button').forEach(b=>b.onclick=()=>{$$('.tabs button').forEach(x=>x.classList.remove('on'));$$('.tp').forEach(x=>x.classList.remove('on'));b.classList.add('on');$$('.tp')[b.dataset.t].classList.add('on')});
+/* reveal + counters */
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('show');io.unobserve(e.target)}}),{threshold:.12});
+$$('.rv').forEach((el,i)=>{el.style.transitionDelay=(i%4)*90+'ms';io.observe(el)});
+$$('[data-n]').forEach(el=>{const n=+el.dataset.n,s=el.dataset.s,t0=performance.now()+400;
+  (function f(t){const p=Math.min(Math.max((t-t0)/1800,0),1);el.textContent=Math.floor(n*(1-Math.pow(1-p,3)))+(p===1?s:'');if(p<1)requestAnimationFrame(f)})(performance.now())});
+/* form */
+$('#cf').addEventListener('submit',async e=>{e.preventDefault();const f=e.target;
+  try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+    if(r.ok){f.reset();$('#ok').style.display='block'}else f.submit()}catch(_){f.submit()}});
+/* neural network canvas */
+const cv=$('#cv'),c=cv.getContext('2d');let W,H,P=[],mx=-999,my=-999;
+function rs(){W=cv.width=cv.offsetWidth;H=cv.height=cv.offsetHeight;const n=Math.min(95,Math.floor(W*H/14000));
+  P=Array.from({length:n},()=>({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5}))}
+rs();addEventListener('resize',rs);
+cv.parentElement.addEventListener('pointermove',e=>{const r=cv.getBoundingClientRect();mx=e.clientX-r.left;my=e.clientY-r.top});
+(function d(){c.clearRect(0,0,W,H);
+  P.forEach((p,i)=>{p.x+=p.vx;p.y+=p.vy;if(p.x<0||p.x>W)p.vx*=-1;if(p.y<0||p.y>H)p.vy*=-1;
+    c.fillStyle='rgba(77,163,255,.8)';c.beginPath();c.arc(p.x,p.y,1.8,0,7);c.fill();
+    for(let j=i+1;j<P.length;j++){const q=P[j],dx=p.x-q.x,dy=p.y-q.y,dd=dx*dx+dy*dy;
+      if(dd<16000){c.strokeStyle='rgba(77,163,255,'+(.22*(1-dd/16000))+')';c.beginPath();c.moveTo(p.x,p.y);c.lineTo(q.x,q.y);c.stroke()}}
+    const ex=p.x-mx,ey=p.y-my;if(ex*ex+ey*ey<22000){c.strokeStyle='rgba(45,226,197,.5)';c.beginPath();c.moveTo(p.x,p.y);c.lineTo(mx,my);c.stroke()}});
+  requestAnimationFrame(d)})();
+
+/* V2 */
+const sp=$('#st');sp.innerHTML=sp.textContent.split(' ').map(w=>'<span>'+w+' </span>').join('');const sw=[...sp.children];
+function sc(){const r=sp.getBoundingClientRect(),p=Math.min(Math.max((innerHeight*.85-r.top)/(r.height+innerHeight*.3),0),1);sw.forEach((w,i)=>w.classList.toggle('on',i/sw.length<p))}
+addEventListener('scroll',sc,{passive:true});sc();
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,n=+el.dataset.c,t0=performance.now();
+ (function f(t){const p=Math.min((t-t0)/1800,1);el.textContent=Math.floor(n*(1-Math.pow(1-p,3)));if(p<1)requestAnimationFrame(f)})(t0)}),{threshold:.5});
+$$('[data-c]').forEach(e=>co.observe(e));
+if(matchMedia('(hover:hover)').matches){
+$$('.card').forEach(c=>{c.addEventListener('pointermove',e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transition='transform .1s';c.style.transform='perspective(900px) rotateX('+(-y*6)+'deg) rotateY('+(x*6)+'deg) translateY(-6px)'});c.addEventListener('pointerleave',()=>{c.style.transition='transform .5s';c.style.transform=''})});
+$$('.btn').forEach(b=>{b.addEventListener('pointermove',e=>{const r=b.getBoundingClientRect();b.style.transform='translate('+((e.clientX-r.left-r.width/2)*.18)+'px,'+((e.clientY-r.top-r.height/2)*.3)+'px)'});b.addEventListener('pointerleave',()=>b.style.transform='')})}
+
+/* intro */
+const pre=$('#pre'),hd=()=>{pre.classList.add('out');setTimeout(()=>pre.remove(),1000)};
+try{if(sessionStorage.getItem('tp')||matchMedia('(prefers-reduced-motion:reduce)').matches)pre.remove();else{sessionStorage.setItem('tp',1);setTimeout(hd,2100)}}catch(e){setTimeout(hd,2100)}
+</script>
+</body>
+</html>
